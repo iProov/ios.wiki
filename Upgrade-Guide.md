@@ -1,5 +1,40 @@
 ## Upgrade Guide
 
+### Upgrading from v6 to v7
+
+iProov v7 is a significant overhaul, and provides many new features, removes old features, and has breaking API changes.
+
+Please consult the [changelog for this release](https://github.com/iProov/ios/releases/tag/7.0.0-beta1) for further information about the changes in this release.
+
+Follow the following steps to upgrade your app from v6 to v7:
+
+1. **If you are upgrading from v6.2.1 or earlier:** You first need to remove the workaround for Socket.IO-Client-Swift being compiled in Swift 3.x. You should **delete** the following code from your `Podfile`:
+
+
+```
+post_install do |installer|
+    installer.pods_project.targets.each do |target|
+        if target.name == 'Socket.IO-Client-Swift'
+            target.build_configurations.each do |config|
+                config.build_settings['SWIFT_VERSION'] = '3.2'
+            end
+        end
+    end
+end
+```
+
+2. **If you are currently using `verify(withServiceProvider...)` or `enrol(withServiceProvider...)`:** ...Which you should not be doing in any production apps! You now need to call the iProov REST API yourself to obtain tokens, rather than relying on the SDK to do this for you. See the Waterloo Bank sample app for an example.
+
+3. Upgrade your `IProov` method calls to use the new public API. All calls should now be changed to `IProov.launch(token: token, animated: true, callback: { (status) in ... }`. See the README for more information on this.
+
+4. **If you are using any `IProovConfig` options:** Update any use of `IProovConfig` to use the new `Options` struct instead. The commonly-used options are still there, however they are now better organised into sub-structs. Consult the README for more information on available options.
+
+5. **If you make use of a custom `baseURL`:** Instead of setting a base URL, you should now pass a `streamingURL` (for Socket.IO streaming) when launching iProov, with `IProov.launch(streamingURL: "https://yoururl.com", token: ...)`.
+
+4. Adapt your user interface to handle the asynchronous nature of iProov v7. You can implement your own streaming progress UI, or allow the user to continue with activities whilst the capture streams in the background. Consult the Waterloo Bank sample app to see a simple example of using [MBProgressHUD](https://github.com/jdg/MBProgressHUD) to provide a similar UX to iProov v6.
+
+### Upgrading from v5 to v6
+
 If you are upgrading from a previous version of iProov, please note the following:-
 
 1. iProov is no longer distributed as a Git submodule, please use Cocoapods instead. Cocoapods allows much easier integration with your project, simpler integration with other libraries, and better distribution and version management.
