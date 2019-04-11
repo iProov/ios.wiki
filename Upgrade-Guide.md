@@ -10,7 +10,6 @@ Follow the following steps to upgrade your app from v6 to v7:
 
 1. **If you are upgrading from v6.2.1 or earlier:** You first need to remove the workaround for Socket.IO-Client-Swift being compiled in Swift 3.x. You should **delete** the following code from your `Podfile`:
 
-
 ```
 post_install do |installer|
     installer.pods_project.targets.each do |target|
