@@ -1,6 +1,6 @@
 When integrating with the Orchestration API, you will obtain back both a streaming URL and token, both of which should be passed to the `IProov.launch()` method:
 
-```
+```swift
 //
 //  OrchestrationAPIClient.swift
 //  iProov Sample Code
