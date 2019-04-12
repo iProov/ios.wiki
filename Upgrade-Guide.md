@@ -22,7 +22,7 @@ post_install do |installer|
 end
 ```
 
-2. **If you are currently using `verify(withServiceProvider...)` or `enrol(withServiceProvider...)`:** ...Which you should not be doing in any production apps! You now need to call the iProov REST API yourself to obtain tokens, rather than relying on the SDK to do this for you. See the Waterloo Bank sample app for an example.
+2. **If you are currently using `verify(withServiceProvider...)` or `enrol(withServiceProvider...)`:** ...Which you should not be doing in any production apps! You now need to call the iProov REST API yourself to obtain tokens, rather than relying on the SDK to do this for you. We have available sample Swift/Alamofire code to do this for both the new [Orchestration API](https://github.com/iProov/ios/blob/nextgen/Sample%20Code/OrchestrationAPIClient.swift), as well as [API v2](https://github.com/iProov/ios/blob/nextgen/Sample%20Code/APIV2Client.swift) if you wish to continue with a purely on-device demo.
 
 3. Upgrade your `IProov` method calls to use the new public API. All calls should now be changed to `IProov.launch(token: token, animated: true, callback: { (status) in ... }`. See the README for more information on this.
 
