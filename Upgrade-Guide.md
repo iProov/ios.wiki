@@ -1,5 +1,3 @@
-## Upgrade Guide
-
 ### Upgrading from v6 to v7
 
 iProov v7 is a significant overhaul, and provides many new features, removes old features, and has breaking API changes.
