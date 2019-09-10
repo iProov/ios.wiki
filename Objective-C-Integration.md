@@ -13,7 +13,7 @@ Be sure to follow the main [README](https://github.com/iProov/ios/blob/master/RE
 
 # Sample code
 
-```
+```objc
 #import <iProov/iProov-Swift.h>
 
 [IProov launchWithStreamingURL:@"https://eu.rp.secure.iproov.me"
