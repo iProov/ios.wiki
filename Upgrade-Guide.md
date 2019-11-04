@@ -34,19 +34,19 @@ Failure to add this will cause your app to crash on launch. Consult the README f
 
 The changes required (if any) depend on your usage of the localizations features:
 
-#### You require the SDK in English only
+- You require the SDK in English only
 
 No changes are required.
 
-#### Your app provided custom Localizable.strings translations
+- Your app provided custom Localizable.strings translations
 
 No changes are required.
 
-#### You were using the `options.ui.locale` setting to force a given locale
+- You were using the `options.ui.locale` setting to force a given locale
 
 This option is no longer available. You should override the `Base` localization in your app instead to customize/translate the strings.
 
-#### You were using the nl/nn/nb/tr localizations provided with the SDK
+- You were using the nl/nn/nb/tr localizations provided with the SDK
 
 These translations are no longer provided bundled with the SDK. If you wish to continue offering them, you need to bundle them within your app instead. If you wish to obtain a copy of these files, please [contact iProov](mailto:support@iproov.com).
 
