@@ -1,4 +1,66 @@
-### Upgrading from v6 to v7
+## Upgrading from v7.x to v7.2.0
+
+### Cocoapods users
+
+Due to the addition of module stability, you must add the following workaround to the bottom of your Podfile:
+
+```
+post_install do |installer|
+    installer.pods_project.targets.each do |target|
+      if ['KeychainAccess', 'Socket.IO-Client-Swift', 'SwiftyJSON'].include? target.name
+        target.build_configurations.each do |config|
+            config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+        end
+      end
+    end
+end
+```
+
+Failure to add this will cause your app to crash on launch. Consult the README for further details.
+
+### Carthage users
+
+Due to the addition of module stability, you must now ensure that Carthage builds iProov's dependencies with the "Build Libraries for Distribution" option enabled.
+
+This can be achieved as follows:
+
+```
+echo 'BUILD_LIBRARY_FOR_DISTRIBUTION=YES'>/tmp/iproov.xcconfig; XCODE_XCCONFIG_FILE=/tmp/iproov.xcconfig carthage build; rm /tmp/iproov.xcconfig
+```
+
+Failure to add this will cause your app to crash on launch. Consult the README for further details.
+
+### Localization changes
+
+The changes required (if any) depend on your usage of the localizations features:
+
+#### You require the SDK in English only
+
+No changes are required.
+
+#### Your app provided custom Localizable.strings translations
+
+No changes are required.
+
+#### You were using the `options.ui.locale` setting to force a given locale
+
+This option is no longer available. You should override the `Base` localization in your app instead to customize/translate the strings.
+
+#### You were using the nl/nn/nb/tr localizations provided with the SDK
+
+These translations are no longer provided bundled with the SDK. If you wish to continue offering them, you need to bundle them within your app instead. If you wish to obtain a copy of these files, please [contact iProov](mailto:support@iproov.com).
+
+#### You are redistributing the iProov SDK within your own framework, and wish to provide localized strings in your framework
+
+You can use the new `options.ui.stringsBundle` setting to pass your framework's bundle as the source of the strings files.
+
+### Fonts changes
+
+`options.ui.boldFont` and `options.ui.regularFont` have both been combined into a single option named `options.ui.font` (which is effectively the same as `regularFont`, since the bold font is not used).
+
+If you were using custom fonts provided by your app, you now need to [specify it in your Info.plist](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app) instead of passing it into `options.ui.fonts`.
+
+## Upgrading from v6 to v7
 
 iProov v7 is a significant overhaul, and provides many new features, removes old features, and has breaking API changes.
 
@@ -30,7 +92,7 @@ end
 
 4. Adapt your user interface to handle the asynchronous nature of iProov v7. You can implement your own streaming progress UI, or allow the user to continue with activities whilst the capture streams in the background. Consult the Waterloo Bank sample app to see a simple example of using [MBProgressHUD](https://github.com/jdg/MBProgressHUD) to provide a similar UX to iProov v6.
 
-### Upgrading from v5 to v6
+## Upgrading from v5 to v6
 
 If you are upgrading from a previous version of iProov, please note the following:-
 
