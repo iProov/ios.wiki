@@ -16,7 +16,7 @@ Module compiled with Swift 5.0 cannot be imported by the Swift 5.1 compiler
 
 The only way to resolve this error would be for the framework vendor to provide a new version of their framework, compiled against the new compiler version.
 
-With module stability, this is no longer necessary, as frameworks can be consumed by Swift 5.0 and above, regardless of compiler version.
+With module stability, this is no longer necessary, as frameworks can be consumed by Swift 5.1 and above, regardless of compiler version.
 
 ### Does iProov support module stability?
 
