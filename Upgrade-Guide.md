@@ -62,7 +62,7 @@ If you were using custom fonts provided by your app, you now need to [specify it
 
 ### Upgrading from v7.2.0-beta1 to v7.2.0
 
-Cocoapods users should add "Starscream" to the list of dependencies for which the workaround is applied. See above (or the README) for further details.
+Cocoapods users should add "Starscream" to the list of dependencies for which the module stability workaround is applied. See above (or the README) for further details.
 
 ## Upgrading from v6 to v7
 
