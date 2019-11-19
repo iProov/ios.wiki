@@ -92,3 +92,5 @@ done
 ```
 
 Check the box entitled "Run script only when installing" which means this script will only be executed when archiving.
+
+> NOTE: Ensure you add this script phase _before_ embedding frameworks, to avoid code signing failures.
