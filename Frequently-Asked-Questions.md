@@ -58,7 +58,7 @@ There are discussions within the SwiftPM community as to whether to support bina
 
 The iProov SDK is distributed as a "fat" framework which includes both simulator & device architectures within a single framework.
 
-When you distribute your app you must remove the simulator architectures. Cocoapods will automatically do this for you (one of the reasons we recommend Cocoapods!) but you can also do this manually by adding a "Run Script" build phase in Xcode as the final step, with the following code:
+When you distribute your app you must remove the simulator architectures. Cocoapods will automatically do this for you (one of the reasons we recommend Cocoapods!) but you can also do this manually by adding a "Run Script" build phase in Xcode after the "Embed Frameworks" step, with the following code:
 
 ```
 APP_PATH="${TARGET_BUILD_DIR}/${WRAPPER_NAME}"
@@ -92,5 +92,3 @@ done
 ```
 
 Check the box entitled "Run script only when installing" which means this script will only be executed when archiving.
-
-> NOTE: Ensure you add this script phase _before_ embedding frameworks, to avoid code signing failures.
