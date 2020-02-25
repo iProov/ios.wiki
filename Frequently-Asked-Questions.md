@@ -28,17 +28,19 @@ Then we have the topic of dependencies. The iProov SDK has dependencies on the f
 - Socket.IO-Client-Swift (which in turn depends on Starscream)
 - SwiftyJSON
 
-Clearly, producing a definitive size impact is very tricky, if not impossible. But, in order to get a fair estimate of the approximate size impact of adding the iProov SDK to your app, we followed the following approach:
+If your app already happens to include any of these dependencies, iProov can simply share the existing copy, which means that it will reduce the size impact of adding the iProov SDK.
+
+Clearly, when taking all these factors into consideration, producing a definitive size impact is very tricky, if not impossible. But, in order to get a fair estimate of the approximate size impact of adding the iProov SDK to your app, we followed the following approach:
 
 A. Produce a basic app with the iProov SDK included
 
 B. Produce a basic app with the iProov SDK excluded
 
-We then generated an "App Thinning Size Report" using Xcode, and calculated the difference in size (size = A-B) for the compressed size of the thinned architecture-specific variant. This incorporates all of the App Store optimisation/thinning/stripping steps, and the size of all iProov dependencies (but will exclude the effect of any delta download updates for updating users).
+We then generated an "App Thinning Size Report" using Xcode, and calculated the difference in size (size = A-B) for the compressed size of the thinned architecture-specific variant. This incorporates all of the App Store optimisation/thinning/stripping steps, and the size of all iProov dependencies (but will exclude the effect of any  dependencies shared with your app or delta download updates for updating users).
 
 This provides a size impact estimation of **785 KB**.
 
-_These calculations were performed in February 2020 using Xcode 11.3.1 and are correct as of iProov SDK 7.2.2_
+_These calculations were performed in February 2020 using Xcode 11.3.1 and are correct as of iProov SDK 7.2.2._
 
 ### What is module stability?
 
