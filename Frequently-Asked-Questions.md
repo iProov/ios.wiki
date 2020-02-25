@@ -8,7 +8,7 @@ We know that SDK size impact is an important factor, and we continue to do every
 
 **The short answer:** It depends. Approximately 785 KB in real terms.
 
-**The long answer: **
+**The long answer:**
 
 Let's talk about the framework first. iProov.framework is approximately 16.5 MB, however, this size bears no resemblance to the actual size impact on your app in terms of what the end-user downloads.
 
