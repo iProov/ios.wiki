@@ -36,7 +36,7 @@ A. Produce a basic app with the iProov SDK included
 
 B. Produce a basic app with the iProov SDK excluded
 
-We then generated an "App Thinning Size Report" using Xcode, and calculated the difference in size (size = A-B) for the compressed size of the thinned architecture-specific variant. This incorporates all of the App Store optimisation/thinning/stripping steps, and the size of all iProov dependencies (but will exclude the effect of any  dependencies shared with your app or delta download updates for updating users).
+We then generated an "App Thinning Size Report" using Xcode, and calculated the difference in size (size = A-B) for the compressed size of the thinned architecture-specific variant. This incorporates all of the App Store optimization/thinning/stripping steps, and the size of all iProov dependencies (but will exclude the effect of any dependencies shared with your app or delta download updates for updating users).
 
 This provides a size impact estimation of **785 KB**.
 
