@@ -1,5 +1,3 @@
-# 🌉 HTML5/Native bridge
-
 ## Introduction
 
 [iProov's HTML5 client](https://github.com/iProov/html5) provides a feature-complete implementation of iProov, developed purely in web technologies and runs in all modern browsers.
