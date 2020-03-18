@@ -56,4 +56,4 @@ We have also implemented this in such a way that if your webpages are served bot
 	
 🎉 **Congratulations!** You have now successfully integrated the HTML5/Native bridge. You can now try launching the iProov HTML5 client from within your WebView-based app. You should find that the native SDK is launched, and then delivers the callbacks straight back to the HTML5 client.
 
-If you require further assistance, please [contact iProov support](mailto: support@iproov.com).
+If you require further assistance, please [contact iProov support](mailto:support@iproov.com).
