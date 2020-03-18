@@ -16,7 +16,7 @@ We have also implemented this in such a way that if your webpages are served bot
 
 	> TIP: Once the iProov HTML5 client has been integrated, test it is working properly in a conventional browser (e.g. Mobile Safari) before proceeding.
 
-2. You need to make sure you set the `prefer_app` on your `<iproov-me>` element, so that the HTML5 client will attempt to launch the native SDK when the launch button is pressed. You should either set it to `always` (for pages that are only ever accessed via a WebView), or `ios-webview` (if the pages are served both via WebViews and via traditional browsers).
+2. You need to make sure you set the `prefer_app` attribute on your `<iproov-me>` element, so that the HTML5 client will attempt to launch the native SDK when the launch button is pressed. You should either set it to `"always"` (for pages that are only ever accessed via a WebView), or `"ios-webview"` (if the pages are served both via WebViews and via traditional browsers).
 
 ## Implementation (app)
 
@@ -24,7 +24,7 @@ We have also implemented this in such a way that if your webpages are served bot
 
 	>  NOTE: You only need to follow the "Installation" instructions, not "Get Started".
 	
-2. You need to ensure that your `WKWebView` has a `navigationDelegate` set. If you're doing any kind of interception of navigation events, chances are you have properly set this already. If not, set it before you continue:
+2. You need to ensure that your `WKWebView` has a `navigationDelegate` set. If you're doing any kind of interception of navigation events in your app, chances are you have properly set this already. If not, set it before you continue:
 
 	```swift
 	webView.navigationDelegate = self
