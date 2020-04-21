@@ -1,8 +1,8 @@
-### How can I translate the SDK/customize the strings?
+## How can I translate the SDK/customize the strings?
 
 Please consult our dedicated [Localization Guide](https://github.com/iProov/ios/wiki/Localization).
 
-### What is the size impact of the iOS SDK?
+## What is the size impact of the iOS SDK?
 
 We know that SDK size impact is an important factor, and we continue to do everything we can to pack iProov's advanced technologies into as small a payload as possible. We get asked this question quite a bit, and it's a hard one to answer.
 
@@ -42,7 +42,7 @@ This provides a size impact estimation of **785 KB**.
 
 _These calculations were performed in February 2020 using Xcode 11.3.1 and are correct as of iProov SDK 7.2.2._
 
-### What is module stability?
+## What is module stability?
 
 [Module stability](https://swift.org/blog/abi-stability-and-more/) is a feature introduced with Swift 5.1 which means that frameworks can be consumed by any version of the Swift compiler.
 
@@ -58,11 +58,11 @@ The only way to resolve this error would be for the framework vendor to provide 
 
 With module stability, this is no longer necessary, as frameworks can be consumed by Swift 5.1 and above, regardless of compiler version.
 
-### Does iProov support module stability?
+## Does iProov support module stability?
 
 Yes, in SDK v7.2.0 and above.
 
-### Why does iProov v7.2.0 require workarounds for Cocoapods/Carthage?
+## Why does iProov v7.2.0 require workarounds for Cocoapods/Carthage?
 
 To enable module stability for a specific framework, one must enable the "Build Libraries for Distribution" option in Xcode at compile-time. This ensures that Xcode enables the necessary settings for module stability, including generation of the `.swiftinterface` files.
 
@@ -82,19 +82,19 @@ If you are managing iProov's dependencies manually (not recommended), you must e
 
 If you continue to encounter issues, please [contact iProov](mailto:support@iproov.com).
 
-### Does iProov support the new XCFramework format?
+## Does iProov support the new XCFramework format?
 
 With iOS 13, Apple introduced the new [XCFramework](https://developer.apple.com/videos/play/wwdc2019/416/) format for binary frameworks. The main advantage of this new format is that it allows the packaging of multiple architectures into a single package without requiring the use of `lipo`.
 
 Currently, this format is not supported by Cocoapods (our main distribution channel), although [work is in progress](https://github.com/CocoaPods/CocoaPods/issues/9148) to do so. We will provide an update on this in due course.
 
-### Does iProov have plans to support Swift Package Manager?
+## Does iProov have plans to support Swift Package Manager?
 
 Swift Package Manager does not support binary frameworks, so unfortunately the answer is no.
 
 There are discussions within the SwiftPM community as to whether to support binary frameworks in the future.
 
-### Help! I get an error when attempting to distribute my app: "IPA processing failed"
+## Help! I get an error when attempting to distribute my app: "IPA processing failed"
 
 The iProov SDK is distributed as a "fat" framework which includes both simulator & device architectures within a single framework.
 
