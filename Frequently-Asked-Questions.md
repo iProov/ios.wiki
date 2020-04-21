@@ -74,7 +74,7 @@ Unfortunately neither Cocoapods nor Carthage currently support this behaviour, t
 
 You can track the development of this feature for Cocoapods [here](https://github.com/CocoaPods/CocoaPods/issues/9148) and for Carthage [here](https://github.com/Carthage/Carthage/pull/2881).
 
-### Help! My app crashes on launch with `__abort_with_payload`
+## Help! My app crashes on launch with `__abort_with_payload`
 
 If you are using Cocoapods or Carthage, check you have applied the required workarounds to ensure that iProov's dependencies are built with the correct settings for modular stability.
 
