@@ -1,1 +1,3 @@
-Welcome to the ios wiki!
+Welcome to the iProov iOS SDK wiki!
+
+Please choose from one of the pages on the right hand side 👉
