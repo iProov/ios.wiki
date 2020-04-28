@@ -26,7 +26,7 @@ The XCFramework distribution of iProov is now the default for Cocoapods users. T
 
 ## Upgrading to v7.3
 
-There are no code changes required to upgrade to v7.3
+There are no code changes required to upgrade to v7.3.
 
 ## Upgrading to v7.2
 
@@ -96,7 +96,7 @@ Cocoapods users should add "Starscream" to the list of dependencies for which th
 
 ## Upgrading to v7.1
 
-There are no code changes required to upgrade to v7.1
+There are no code changes required to upgrade to v7.1.
 
 ## Upgrading to v7.0
 
