@@ -98,7 +98,7 @@ Cocoapods users should add "Starscream" to the list of dependencies for which th
 
 There are no code changes required to upgrade to v7.1
 
-## Upgrading from v6 to v7
+## Upgrading to v7.0
 
 iProov v7 is a significant overhaul, and provides many new features, removes old features, and has breaking API changes.
 
@@ -130,7 +130,7 @@ end
 
 4. Adapt your user interface to handle the asynchronous nature of iProov v7. You can implement your own streaming progress UI, or allow the user to continue with activities whilst the capture streams in the background. Consult the Waterloo Bank sample app to see a simple example of using [MBProgressHUD](https://github.com/jdg/MBProgressHUD) to provide a similar UX to iProov v6.
 
-## Upgrading from v5 to v6
+## Upgrading to v6.0
 
 If you are upgrading from a previous version of iProov, please note the following:-
 
