@@ -1,4 +1,4 @@
-## Upgrading from v7.x to v7.4.0
+## Upgrading from v7.2 or v7.3 to v7.4
 
 ### Cocoapods users
 
