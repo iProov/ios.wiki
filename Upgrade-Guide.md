@@ -22,7 +22,7 @@ The XCFramework distribution of iProov is now the default for Cocoapods users. T
    end
    ```
 
-   NOTE: As of Cocoapods 1.10 release, this workaround [should no longer be required](https://github.com/CocoaPods/CocoaPods/issues/9232).
+   NOTE: As of Cocoapods 1.10 release (not yet released at the time of writing), this workaround [should no longer be required](https://github.com/CocoaPods/CocoaPods/issues/9232).
 
 ## Upgrading from v7.x to v7.2.0
 
