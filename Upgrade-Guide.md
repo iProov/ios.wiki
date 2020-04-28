@@ -90,8 +90,6 @@ _You should use the new `options.ui.stringsBundle` setting to pass your framewor
 
 If you were using custom fonts provided by your app, you now need to [specify it in your Info.plist](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app) instead of passing it into `options.ui.fonts`.
 
-## Upgrading to v7.2
-
 ### Upgrading from v7.2.0-beta1 to v7.2.0
 
 Cocoapods users should add "Starscream" to the list of dependencies for which the module stability workaround is applied. See above (or the README) for further details.
