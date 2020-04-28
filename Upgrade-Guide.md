@@ -1,4 +1,4 @@
-## Upgrading from v7.2 or v7.3 to v7.4
+## Upgrading to v7.4
 
 ### Cocoapods users
 
@@ -24,7 +24,11 @@ The XCFramework distribution of iProov is now the default for Cocoapods users. T
 
    NOTE: As of Cocoapods 1.10 release (not yet released at the time of writing), this workaround [should no longer be required](https://github.com/CocoaPods/CocoaPods/issues/9232).
 
-## Upgrading from v7.x to v7.2.0
+## Upgrading to v7.3
+
+There are no code changes required to upgrade to v7.3
+
+## Upgrading to v7.2
 
 ### Cocoapods users
 
@@ -86,9 +90,15 @@ _You should use the new `options.ui.stringsBundle` setting to pass your framewor
 
 If you were using custom fonts provided by your app, you now need to [specify it in your Info.plist](https://developer.apple.com/documentation/uikit/text_display_and_fonts/adding_a_custom_font_to_your_app) instead of passing it into `options.ui.fonts`.
 
+## Upgrading to v7.2
+
 ### Upgrading from v7.2.0-beta1 to v7.2.0
 
 Cocoapods users should add "Starscream" to the list of dependencies for which the module stability workaround is applied. See above (or the README) for further details.
+
+## Upgrading to v7.1
+
+There are no code changes required to upgrade to v7.1
 
 ## Upgrading from v6 to v7
 
