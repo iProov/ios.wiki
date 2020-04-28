@@ -1,3 +1,29 @@
+## Upgrading from v7.x to v7.4.0
+
+### Cocoapods users
+
+The XCFramework distribution of iProov is now the default for Cocoapods users. There are two implications of this:
+
+1. You must now use Cocoapods 1.9.0 or newer.
+
+2. The workaround applied to the bottom of your Podfile should be updated to include the iProov target in the list.
+
+   The new Podfile workaround is therefore as follows:
+
+   ```
+   post_install do |installer|
+       installer.pods_project.targets.each do |target|
+         if ['iProov', 'KeychainAccess', 'Socket.IO-Client-Swift', 'Starscream', 'SwiftyJSON'].include? target.name
+           target.build_configurations.each do |config|
+               config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+           end
+         end
+       end
+   end
+   ```
+
+
+
 ## Upgrading from v7.x to v7.2.0
 
 ### Cocoapods users
