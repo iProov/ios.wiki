@@ -84,15 +84,15 @@ If you continue to encounter issues, please [contact iProov](mailto:support@ipro
 
 ## Does iProov support the new XCFramework format?
 
-With iOS 13, Apple introduced the new [XCFramework](https://developer.apple.com/videos/play/wwdc2019/416/) format for binary frameworks. The main advantage of this new format is that it allows the packaging of multiple architectures into a single package without requiring the use of `lipo`.
+Yes. As of SDK v7.4.0 the framework is distributed both as an XCFramework and as "fat" dynamic framework.
 
-Currently, this format is not supported by Cocoapods (our main distribution channel), although [work is in progress](https://github.com/CocoaPods/CocoaPods/issues/9148) to do so. We will provide an update on this in due course.
+The XCFramework can be used by Cocoapods users and for those who have opted for manual installation. Carthage users and our Xamarin bindings continue to rely on the legacy fat framework as these tools do not yet have proper support for XCFrameworks.
 
 ## Does iProov have plans to support Swift Package Manager?
 
-Swift Package Manager does not support binary frameworks, so unfortunately the answer is no.
+Swift Package Manager was originally designed to support source-only packages (i.e. open source projects). As of Swift 5.3, the maintainers have [implemented support for binary packages in SwiftPM](https://github.com/apple/swift-evolution/blob/master/proposals/0272-swiftpm-binary-dependencies.md).
 
-There are discussions within the SwiftPM community as to whether to support binary frameworks in the future.
+Once Swift 5.3 and the associated toolchain has been release, we intend to support Swift Package Manager.
 
 ## Help! I get an error when attempting to distribute my app: "IPA processing failed"
 
