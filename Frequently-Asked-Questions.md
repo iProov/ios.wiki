@@ -96,11 +96,11 @@ Once Swift 5.3 and the associated toolchain has been released, we intend to supp
 
 ## Whilst developing, can I use iProov from the iOS Simulator?
 
-Whilst the iProov SDK is distributed with the i386 and x86_64 architectures to allow your app to continue to be built to run on the simulator, it is not possible to actually run iProov in the simulator.
+Whilst the iProov SDK is distributed with the i386 and x86_64 architectures to allow your app to continue to be built to run on the simulator, it is not possible to actually run an iProov claim in the simulator.
 
-The simple reason for this is because the iProov SDK requires access to the camera in order to operate, and the iOS Simulator has no access to the camera.
+The simple reason for this is because the iProov SDK requires access to the camera in order to capture imagery, and the iOS Simulator has no access to the camera.
 
-We are looking at providing a dummy camera input in a future SDK update. For the time being, if you attempt to iProov from the simulator, you will get a `cameraError`.
+We are looking at providing a fake camera input in a future SDK update to allow simulation of a dummy iProov claim. For the time being, if you attempt to iProov from the simulator, you will get a `cameraError`.
 
 ## Help! I get an error when attempting to distribute my app: "IPA processing failed"
 
