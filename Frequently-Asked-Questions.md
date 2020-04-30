@@ -90,9 +90,17 @@ The XCFramework can be used by Cocoapods users and for those who have opted for 
 
 ## Does iProov have plans to support Swift Package Manager?
 
-Swift Package Manager was originally designed to support source-only packages (i.e. open source projects). As of Swift 5.3, the maintainers have [implemented support for binary packages in SwiftPM](https://github.com/apple/swift-evolution/blob/master/proposals/0272-swiftpm-binary-dependencies.md).
+Swift Package Manager originally only supported source-only packages (i.e. open source projects). As of Swift 5.3, the maintainers have now [implemented support for binary packages in SwiftPM](https://github.com/apple/swift-evolution/blob/master/proposals/0272-swiftpm-binary-dependencies.md).
 
-Once Swift 5.3 and the associated toolchain has been release, we intend to support Swift Package Manager.
+Once Swift 5.3 and the associated toolchain has been released, we intend to support Swift Package Manager.
+
+## Whilst developing, can I use iProov from the iOS Simulator?
+
+Whilst the iProov SDK is distributed with the i386 and x86_64 architectures to allow your app to continue to be built to run on the simulator, it is not possible to actually run iProov in the simulator.
+
+The simple reason for this is because the iProov SDK requires access to the camera in order to operate, and the iOS Simulator has no access to the camera.
+
+We are looking at providing a dummy camera input in a future SDK update. For the time being, if you attempt to iProov from the simulator, you will get a `cameraError`.
 
 ## Help! I get an error when attempting to distribute my app: "IPA processing failed"
 
