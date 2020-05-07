@@ -2,9 +2,7 @@
 
 [iProov's Web SDK](https://github.com/iProov/web) provides a feature-complete implementation of iProov, developed purely in web technologies and runs in all modern browsers.
 
-However, [iOS does not support camera access from WebView-based apps](https://bugs.webkit.org/show_bug.cgi?id=185448#c6). Therefore, if you are building a WKWebView-based app, you will find that the Web SDK fails to work properly.
-
-To solve this issue, starting with iOS SDK v7.3.0 and Web SDK (previously known as HTML5) beta 5.4, we now provide a **Web/Native bridge** which will seamlessly launch the native iOS SDK from your WebView-based app, iProov the user, and then transparently deliver the callbacks to your WebView-based app.
+We now provide a **Web/Native bridge** which will seamlessly launch the native Android SDK from your WebView-based app, iProov the user, and then transparently deliver the callbacks to your WebView-based app.  
 
 This has been designed to require minimal implementation changes to your app, by translating the native callbacks into JavaScript events.
 
@@ -16,41 +14,65 @@ We have also implemented this in such a way that if your webpages are served bot
 
 	> TIP: Once the iProov Web SDK has been integrated, test it is working properly in a conventional browser (e.g. Mobile Safari) before proceeding.
 
-2. You need to make sure you set the `prefer_app` attribute on your `<iproov-me>` element, so that the Web SDK will attempt to launch the native SDK when the launch button is pressed. You should either set it to `"always"` (for pages that are only ever accessed via a WebView), or `"ios-webview"` (if the pages are served both via WebViews and via traditional browsers).
+2. You need to make sure you set the `prefer_app` attribute on your `<iproov-me>` element, so that the Web SDK will attempt to launch the native SDK when the launch button is pressed. You should either set it to `"always"` (for pages that are only ever accessed via a WebView), or `"android-webview"` (if the pages are served both via WebViews and via traditional browsers).
 
 ## Implementation (app)
 
-1. You need to add the iProov iOS SDK to your native app. Follow the installation instructions [here](https://github.com/iProov/ios#-installation).
+1. Include the iProov Android SDK v5.2.0+ into your native app. Follow the installation instructions [here](https://github.com/iProov/android#-installation).
 
 	>  NOTE: You only need to follow the "Installation" instructions, not "Get Started".
 	
-2. You need to ensure that your `WKWebView` has a `navigationDelegate` set. If you're doing any kind of interception of navigation events in your app, chances are you have properly set this already. If not, set it before you continue:
 
-	```swift
-	webView.navigationDelegate = self
+2. Enable JavaScript execution in your webView
+
+	```kotlin
+	webView.settings.javaScriptEnabled = true
 	```
-	
-3. You need to pass the iProov SDK navigation events so that it will be launched when requested by the Web SDK:
 
-	```swift
-	extension MyViewController: WKNavigationDelegate {
+4. You need to pass webView navigation events to the iProov SDK so that it will be launched when requested by the Web SDK, you do this by attaching a `WebViewClient`:
 
-	    func webView(_ webView: WKWebView, decidePolicyFor navigationAction: WKNavigationAction, decisionHandler: @escaping (WKNavigationActionPolicy) -> Void) {
-	
-	        guard navigationAction.navigationType == .linkActivated,
-	            let url = navigationAction.request.url,
-	            IProov.handle(url: url, from: webView) else {
-	
-	            decisionHandler(.allow)
-	            return
-	        }
-	
-	        decisionHandler(.cancel)
-	    }
+##### Kotlin
 
-	}
-	
-	```
+```kotlin
+	override fun onCreate(savedInstanceState: Bundle?) {
+            super.onCreate(savedInstanceState)
+
+	    val webView : WebView = findViewById(R.id.your_webView)
+            webView.webViewClient = object : WebViewClient() {
+
+            @RequiresApi(Build.VERSION_CODES.LOLLIPOP)
+            override fun shouldOverrideUrlLoading(view: WebView?, request: WebResourceRequest?): Boolean
+                = request?.let { IProov.handle(it.url, view!!) } ?: false
+
+            override fun shouldOverrideUrlLoading(view: WebView?, url: String?): Boolean
+                = url?.let { IProov.handle(Uri.parse(it), view!!) } ?: false
+        }
+    }
+```
+##### Java
+
+
+```java
+    @Override
+    protected void onCreate(@Nullable Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        WebView webView = findViewById(R.id.your_webView);
+
+        webView.setWebViewClient(new WebViewClient() {
+
+            @RequiresApi(api = Build.VERSION_CODES.LOLLIPOP)
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+                return IProov.handle(request.getUrl(), view);
+            }
+
+            @Override
+            public boolean shouldOverrideUrlLoading(WebView view, String url) {
+                return IProov.handle(Uri.parse(url), view);
+            }
+        });
+    }
+```
 	
 	> Note: The `IProov.handle()` call is only ever used to determine whether to launch the native SDK in response to the navigation event, and this is done locally on-device. iProov does not monitor or collect the navigation events in your app. If you are concerned about this call from a privacy perspective, you can feel free to add an additional check to only pass iProov URL's with the host `iproov.app`.
 	
