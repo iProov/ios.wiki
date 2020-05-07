@@ -146,3 +146,7 @@ Check the box entitled "Run script only when installing" which means this script
 We currently support Xamarin. Further details can be found [here](https://github.com/iProov/xamarin).
 
 At this point in time, we do not currently officially support any other cross-platform development platform. If you wish to express an interest in iProov being made available on other platforms, we'd love to hear from you! Please contact [support@iproov.com](mailto:support@iproov.com).
+
+## Does the iProov SDK support bitcode?
+
+Yes, the SDK has full support for bitcode.
