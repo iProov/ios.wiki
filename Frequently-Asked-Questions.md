@@ -23,11 +23,11 @@ Let's talk about the framework first. iProov.framework is approximately 16.5 MB,
 5. When a user updates to a new version of your app, it only downloads the delta (or, difference) between the two versions (on a file-by-file basis). This means that if you include the iProov SDK in your app and the user subsequently updates their version of your app, they may only need to download very little - if any - new iProov executable code.
 
 6. Then we have the topic of dependencies. The iProov SDK has dependencies on the following libraries:
-  - KeychainAccess
-  - Socket.IO-Client-Swift (which in turn depends on Starscream)
-  - SwiftyJSON
+    - KeychainAccess
+    - Socket.IO-Client-Swift (which in turn depends on Starscream)
+    - SwiftyJSON
 
-  If your app already happens to include any of these dependencies, iProov can simply share the existing copy, which means that it will reduce the size impact of adding the iProov SDK.
+    If your app already happens to include any of these dependencies, iProov can simply share the existing copy, which means that it will reduce the size impact of adding the iProov SDK.
 
 Clearly, when taking all these factors into consideration, producing a definitive size impact is very tricky, if not impossible. But, in order to get a fair estimate of the approximate size impact of adding the iProov SDK to your app, we followed the following approach:
 
