@@ -10,25 +10,24 @@ We know that SDK size impact is an important factor, and we continue to do every
 
 **The long answer:**
 
-Let's talk about the framework first. iProov.framework is approximately 16.5 MB, however, this size bears no resemblance to the actual size impact on your app in terms of what the end-user downloads.
+Let's talk about the framework first. iProov.framework is approximately 16.5 MB, however, this size bears no resemblance to the actual size impact on your app in terms of what the end-user downloads, for the following reasons:
 
-Firstly, the framework is a so-called "fat" framework, as it includes the necessary architectures for physical devices (armv7 & arm64) as well as the iOS simulator (i386 & x86_64). When submitting your app to the App Store, the simulator architectures are removed, leaving only the device architectures.
+1. The framework is a so-called "fat" universal framework, as it includes the necessary architectures for physical devices (armv7 & arm64) as well as the iOS simulator (i386 & x86_64). When submitting your app to the App Store, the simulator architectures are removed, leaving only the device architectures.
 
-Secondly, the framework also includes Bitcode. Bitcode is an intermediate code representation that is used by Apple to dynamically recompile your app during the App Store submission process. Regardless of whether you have Bitcode enabled for your app or not, Bitcode is always stripped from your app before delivery to end-users.
+2. The framework also includes Bitcode. Bitcode is an intermediate code representation that is used by Apple to dynamically recompile your app during the App Store submission process. Regardless of whether you have Bitcode enabled for your app or not, Bitcode is always stripped from your app before delivery to end-users.
 
-Thirdly, the App Store submission process utilizes a process called "App Thinning" to create an optimized version of your app, which creates separate slices of your app for each architecture.
+3. The App Store submission process utilizes a process called "App Thinning" to create an optimized version of your app, which creates separate slices of your app for each architecture.
 
-Fourth, all apps downloaded from the App Store are compressed, which can provide a significant size reduction.
+4. All apps downloaded from the App Store are compressed, which can provide a significant size reduction.
 
-Finally, when a user updates to a new version of your app, it only downloads the delta (or, difference) between the two versions (on a file-by-file basis). This means that if you include the iProov SDK in your app and the user subsequently updates their version of your app, they may only need to download very little - if any - new iProov executable code.
+5. When a user updates to a new version of your app, it only downloads the delta (or, difference) between the two versions (on a file-by-file basis). This means that if you include the iProov SDK in your app and the user subsequently updates their version of your app, they may only need to download very little - if any - new iProov executable code.
 
-Then we have the topic of dependencies. The iProov SDK has dependencies on the following libraries:
+6. Then we have the topic of dependencies. The iProov SDK has dependencies on the following libraries:
+  - KeychainAccess
+  - Socket.IO-Client-Swift (which in turn depends on Starscream)
+  - SwiftyJSON
 
-- KeychainAccess
-- Socket.IO-Client-Swift (which in turn depends on Starscream)
-- SwiftyJSON
-
-If your app already happens to include any of these dependencies, iProov can simply share the existing copy, which means that it will reduce the size impact of adding the iProov SDK.
+  If your app already happens to include any of these dependencies, iProov can simply share the existing copy, which means that it will reduce the size impact of adding the iProov SDK.
 
 Clearly, when taking all these factors into consideration, producing a definitive size impact is very tricky, if not impossible. But, in order to get a fair estimate of the approximate size impact of adding the iProov SDK to your app, we followed the following approach:
 
