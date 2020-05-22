@@ -2,7 +2,7 @@
 
 ### Native Bridge users
 
-SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integration between the iOS and Web SDKs. There are two implications of this:
+SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integration between the iOS and Web SDKs, with a richer feature set and more reliable protocol. There are two implications of this:
 
 1. You must now use Web SDK v2.1.0 or newer, which includes support for Native Bridge 2.0
 
