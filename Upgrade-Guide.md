@@ -1,6 +1,6 @@
 ## Upgrading to v7.5
 
-### Native Bridge users
+### Native Bridge users
 
 SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integration between the iOS and Web SDKs, with a richer feature set and more reliable protocol. There are two implications of this:
 
