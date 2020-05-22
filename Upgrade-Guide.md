@@ -1,3 +1,19 @@
+## Upgrading to v7.5
+
+### Native Bridge users
+
+SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integration between the iOS and Web SDKs. There are two implications of this:
+
+1. You must now use Web SDK v2.1.0 or newer, which includes support for Native Bridge 2.0
+
+2. You must update your webview integration code to use the new Native Bridge 2.0 integration as follows:
+
+  (i) You should remove the `WKNavigationDelegate` code, as it is no longer required to intercept URL navigation events.
+
+  (ii) Instead, you should simply call `webView.installIProovNativeBridge()` as early as possible in your view controller lifecycle (e.g. `viewDidLoad`) which will add the Native Bridge functionality into the webview.
+
+Please note that the legacy Native Bridge is no longer supported in SDK v7.5, so this is a mandatory upgrade.
+
 ## Upgrading to v7.4
 
 ### Cocoapods users
