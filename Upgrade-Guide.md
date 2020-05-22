@@ -8,9 +8,9 @@ SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integ
 
 2. You must update your webview integration code to use the new Native Bridge 2.0 integration as follows:
 
-  (i) You should remove the `WKNavigationDelegate` code, as it is no longer required to intercept URL navigation events.
+   (i) You should remove the `WKNavigationDelegate` code, as it is no longer required to intercept URL navigation events.
 
-  (ii) Instead, you should simply call `webView.installIProovNativeBridge()` as early as possible in your view controller lifecycle (e.g. `viewDidLoad`) which will add the Native Bridge functionality into the webview.
+   (ii) Instead, you should simply call `webView.installIProovNativeBridge()` as early as possible in your view controller lifecycle (e.g. `viewDidLoad`) which will add the Native Bridge functionality into the webview.
 
 Please note that the legacy Native Bridge is no longer supported in SDK v7.5, so this is a mandatory upgrade.
 
