@@ -36,25 +36,29 @@ You need to add the iProov iOS SDK to your native app. Follow the installation i
 
 The instructions now differ depending on whether you are using Native Bridge 2.0 or 1.0 (legacy).
 
-## Native Bridge 2.0
+---
 
-### Implementation (web)
+### Native Bridge 2.0
+
+#### Implementation (web)
 
 No further work is required.
 
-### Implementation (app)
+#### Implementation (app)
 	
 1. Use `import iProov` to import the iProov iOS SDK in the file where your `WKWebView` is declared.
 	
 2. As early as possible in the lifecycle of your `WKWebView` (e.g. in your view controller's `viewDidLoad` method), call `webView.installIProovNativeBridge()`.
 
-## Native Bridge 1.0
+---
 
-### Implementation (web)
+### Native Bridge 1.0
+
+#### Implementation (web)
 
 You need to make sure you set the `prefer_app` attribute on your `<iproov-me>` element, so that the Web SDK will attempt to launch the native SDK when the launch button is pressed. You should either set it to `"always"` (for pages that are only ever accessed via a WebView), or `"ios-webview"` (if the pages are served both via WebViews and via traditional browsers).
 
-### Implementation (app)
+#### Implementation (app)
 
 1. Use `import iProov` to import the iProov iOS SDK in the file where your `WKWebView` is declared.
 	
@@ -87,6 +91,8 @@ You need to make sure you set the `prefer_app` attribute on your `<iproov-me>` e
 	```
 	
 	> Note: The `IProov.handle()` call is only ever used to determine whether to launch the native SDK in response to the navigation event, and this is done locally on-device. iProov does not monitor or collect the navigation events in your app. If you are concerned about this call from a privacy perspective, you can feel free to add an additional check to only pass iProov URL's with the host `iproov.app`.
+	
+---
 	
 🎉 **Congratulations!** You have now successfully integrated the Web/Native bridge. You can now try launching the iProov Web SDK from within your WebView-based app. You should find that the native SDK is launched, and then delivers the callbacks straight back to the Web SDK.
 
