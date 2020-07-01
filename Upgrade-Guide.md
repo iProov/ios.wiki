@@ -1,3 +1,13 @@
+## Upgrading to v7.6
+
+v7.6 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
+
+You must now implement new the `.connecting` and `.connected` statuses in the iProov callback.
+
+If you do not wish to implement your own custom UI for connecting and revert to the legacy behaviour from v7.5 and earlier, you can opt-out of this new feature by setting `options.ui.useLegacyConnectingUI = true` which will continue to show the connecting indication within the iProov SDK itself.
+
+Please note that the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
+
 ## Upgrading to v7.5
 
 ### Native Bridge users
@@ -6,7 +16,7 @@ SDK v7.5 includes Native Bridge 2.0, which provides a far simpler one-line integ
 
 1. You must now use Web SDK v2.1.0 or newer, which includes support for Native Bridge 2.0
 
-2. You must update your webview integration code to use the new Native Bridge 2.0 integration as follows:
+2. You must update your WebView integration code to use the new Native Bridge 2.0 integration as follows:
 
    (i) You should remove the `WKNavigationDelegate` code, as it is no longer required to intercept URL navigation events.
 
