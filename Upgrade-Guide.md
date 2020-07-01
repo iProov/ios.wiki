@@ -1,6 +1,6 @@
 ## Upgrading to v7.6
 
-### Change to callbacks
+### Change to callbacks
 
 v7.6 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
 
