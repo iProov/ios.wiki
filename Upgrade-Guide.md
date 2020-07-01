@@ -1,5 +1,7 @@
 ## Upgrading to v7.6
 
+### Change to callbacks
+
 v7.6 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
 
 You must now implement new the `.connecting` and `.connected` statuses in the iProov callback.
@@ -7,6 +9,8 @@ You must now implement new the `.connecting` and `.connected` statuses in the iP
 If you do not wish to implement your own custom UI for connecting and revert to the legacy behaviour from v7.5 and earlier, you can opt-out of this new feature by setting `options.ui.useLegacyConnectingUI = true` which will continue to show the connecting indication within the iProov SDK itself.
 
 Please note that the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
+
+Also be advised that `options.ui.loadingTintColor` has also been deprecated, as this only takes effect when the legacy connecting UI is displayed.
 
 ## Upgrading to v7.5
 
