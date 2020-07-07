@@ -101,6 +101,43 @@ The simple reason for this is because the iProov SDK requires access to the came
 
 We are looking at providing a fake camera input in a future SDK update to allow simulation of a dummy iProov claim. For the time being, if you attempt to iProov from the simulator, you will get a `cameraError`.
 
+## Help! I get "unknown attribute" errors when attempting to build my app on Xcode 11.3 or earlier
+
+If attempting to use the latest iProov SDK versions in Xcode 11.3 or earlier, you will get compiler errors such as:
+
+- `Unknown attribute '_inheritsConvenienceInitializers`
+- `Unknown attribute '_hasMissingDesignatedInitializers`
+
+This is due to these being new attributes which are not supported in older Xcode versions.
+
+We strongly advise upgrading to the latest version of Xcode, however if that is not possible for whatever reason, the following workaround can be applied to strip the offending attributes from the SDK at build-time:
+
+1. Edit the Scheme(s) used to build your app.
+
+2. Under the "Build" section, select "Pre-actions".
+
+3. Press the + button at the bottom left of the pane and select "New Run Script Action".
+
+4. Next to "Provide build settings from", select your app target.
+
+5. Add the following script:
+
+	```
+	# Cocoapods
+	if [ -d "${PROJECT_DIR}/Pods/iProov" ]; then
+		find ${PROJECT_DIR}/Pods/iProov/iProov.xcframework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_inheritsConvenienceInitializers '// {} +
+		find ${PROJECT_DIR}/Pods/iProov/iProov.xcframework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_hasMissingDesignatedInitializers '// {} +
+	fi
+	
+	# Carthage
+	if [ -d "${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework" ]; then
+	    find ${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_inheritsConvenienceInitializers '// {} +
+	    find ${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_hasMissingDesignatedInitializers '// {} +
+	fi
+	```
+
+6. You should now be able to build your app successfully.
+
 ## Help! I get an error when attempting to distribute my app: "IPA processing failed"
 
 The iProov SDK is distributed as a "fat" framework which includes both simulator & device architectures within a single framework.
