@@ -19,7 +19,7 @@ The above flow is shown in the following diagram:
 
 Before starting out, here's what you'll need:
 
-- iProov credentials (API key & secret for your service provider). If you don't have these yet, you'll need to [sign up on the iProov customer portal](https://demo.iproov.com).
+- iProov credentials (API key & secret for your service provider). If you don't have these yet, you'll need to [sign up on the iProov customer portal](https://portal.iproov.com).
 
 - Identify which document scanner you would like to use, and obtain any API key/license from the software vendor as required. iProov works with any document scanner, the important thing is to ensure that your chosen document scanner will allow you to extract the dewarped face image from the scanned document. (If it does not, you will need to run your own face detection and perhaps perspective correction on the document image in order to extract the face, before passing it to iProov.)
 
