@@ -11,7 +11,7 @@ A high-level description of the flow we're going to create is as follows:
 
 The above flow is shown in the following diagram:
 
-![](https://drive.google.com/uc?export=view&id=1ukEl2Zb2iAJFaAjEiytrvbwfkvXhwy_D)
+![](https://www.dropbox.com/s/6ayaadiv6sv6xcv/ios-id-match.png)
 
 > ⚠️ **SECURITY NOTICE:** This guide instructs you to put your iProov API key & secret into your iOS app. This is a major security issue and whilst acceptable for a PoC, you should never embed your API secret into any client software. Make sure you generate a fresh set of credentials before putting your app into production.
 
