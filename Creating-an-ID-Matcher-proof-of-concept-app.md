@@ -1,4 +1,4 @@
-This quick-start guide will take you through the process of creating your own proof-of-concept demo of 🛂[ID Matcher](https://www.iproov.com/products/id-matcher) on iOS, without the need to write any back-end code.
+This quick-start guide will take you through the process of creating your own proof-of-concept demo of [ID Matcher](https://www.iproov.com/products/id-matcher) on iOS, without the need to write any back-end code.
 
 ## Overview
 
@@ -11,7 +11,7 @@ A high-level description of the flow we're going to create is as follows:
 
 The above flow is shown in the following diagram:
 
-![](https://www.dropbox.com/s/6ayaadiv6sv6xcv/ios-id-match.png)
+![](https://www.dropbox.com/s/6ayaadiv6sv6xcv/ios-id-match.png?dl=1)
 
 > ⚠️ **SECURITY NOTICE:** This guide instructs you to put your iProov API key & secret into your iOS app. This is a major security issue and whilst acceptable for a PoC, you should never embed your API secret into any client software. Make sure you generate a fresh set of credentials before putting your app into production.
 
