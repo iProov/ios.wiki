@@ -125,24 +125,23 @@ Failure to add this will cause your app to crash on launch. Consult the README f
 The changes required (if any) depend on your usage of the localizations features:
 
 - **You require the SDK in English only**
-
-_No changes are required._
+	- _No changes are required._
 
 - **Your app provided custom Localizable.strings translations**
 
-_No changes are required._
+	- _No changes are required._
 
 - **You were using the `options.ui.locale` setting to force a given locale**
 
-_This option is no longer available. You should override the `Base` localization in your app instead to customize/translate the strings._
+	- _This option is no longer available. You should override the `Base` localization in your app instead to customize/translate the strings._
 
 - **You were using the nl/nn/nb/tr localizations provided with the SDK**
 
-_These translations are no longer provided bundled with the SDK. If you wish to continue offering them, you need to bundle them within your app instead. If you wish to obtain a copy of these files, please [contact iProov](mailto:support@iproov.com)._
+	- _These translations are no longer provided bundled with the SDK. If you wish to continue offering them, you need to bundle them within your app instead. If you wish to obtain a copy of these files, please [contact iProov](mailto:support@iproov.com)._
 
 - **You are redistributing the iProov SDK within your own framework, and wish to provide localized strings in your framework**
 
-_You should use the new `options.ui.stringsBundle` setting to pass your framework's bundle as the source of the strings files._
+	- _You should use the new `options.ui.stringsBundle` setting to pass your framework's bundle as the source of the strings files._
 
 ### Fonts changes
 
