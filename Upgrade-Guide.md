@@ -10,13 +10,13 @@ If you do not wish to implement your own custom UI for connecting and revert to 
 
 Please note that the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
 
-### Changes to UI customization
+### Changes to UI customization
 
 There is a new option called `options.ui.livenessTintColor`. Customers who are using the new Liveness Assurance technology as part of Basic Face Verifier can use this option to set the tint color of the screen during the Liveness Assurance face scan.
 
 Due to the new connection callback statuses, `options.ui.loadingTintColor` option has also been deprecated, as this only takes effect when the legacy connecting UI is displayed.
 
-### Cocoapods users
+### Cocoapods users
 
 SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you can remove these pods from the workaround in your Podfile. Cocoapods 1.10 is due to be released very soon and will mean that this workaround is no longer required.
 
