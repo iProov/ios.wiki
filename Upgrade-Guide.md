@@ -12,6 +12,12 @@ If you do not wish to implement your own custom UI for connecting and revert to 
 
 > **⚠️ NOTE:** the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
 
+### Handling failures & errors
+
+- `streamingError` has been renamed to `networkError`.
+
+- The `user_timeout` and `network_problem` failures are now returned as `networkError`s for improved consistency.
+
 ### Changes to UI customization
 
 There is a new option called `options.ui.livenessTintColor`. Customers who are using the new Liveness Assurance technology as part of Basic Face Verifier can use this option to set the tint color of the screen during the Liveness Assurance face scan.
