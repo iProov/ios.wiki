@@ -20,6 +20,20 @@ Due to the new connection callback statuses, `options.ui.loadingTintColor` optio
 
 SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you can remove these pods from the workaround in your Podfile. Cocoapods 1.10 is due to be released very soon and will mean that this workaround is no longer required.
 
+The new workaround is therefore as follows:
+
+```
+post_install do |installer|
+    installer.pods_project.targets.each do |target|
+      if ['iProov', 'Socket.IO-Client-Swift', 'Starscream'].include? target.name
+        target.build_configurations.each do |config|
+            config.build_settings['BUILD_LIBRARY_FOR_DISTRIBUTION'] = 'YES'
+        end
+      end
+    end
+end
+```
+
 ## Upgrading to v7.5
 
 ### Native Bridge users
