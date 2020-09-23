@@ -2,7 +2,7 @@
 
 ### New connection callback statuses
 
-v7.6 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
+v8.0 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
 
 You must now implement new the `.connecting` and `.connected` statuses in the iProov callback.
 
