@@ -14,11 +14,11 @@ In iOS SDK v7.5 and Web SDK v2.1 we have introduced Native Bridge 2.0.
 
 Please consult the following table to determine which Native Bridge version is supported in your iProov SDK version:
 
-| iOS SDK | Native Bridge |
-|-----------------|-----------------------|
-| SDK v7.2 and older | Unsupported |
-| SDK v7.3 and v7.4 | Native Bridge 1.0 |
-| SDK v7.5 and newer | Native Bridge 2.0 |
+| iOS SDK            | Native Bridge     | Web SDK        |
+|--------------------|-------------------| -------------- |
+| SDK v7.2 and older | Unsupported       | Unsupported    |
+| SDK v7.3 and v7.4  | Native Bridge 1.0 | >=2.0.0 <3.0.0 |
+| SDK v7.5 and newer | Native Bridge 2.0 | >=2.1.0        |
 
 ## Installation
 
