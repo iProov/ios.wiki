@@ -1,12 +1,45 @@
 ## Upgrading to v8.0
 
+v8.0 is a major release and provides new APIs with breaking changes.
+
+### Changes to `.success` & `.failure` statuses
+
+In v7.0, the `.success` and `.failure` cases provided additional contextual information (`token`/`reason`/`feedbackCode`) directly in their associated values:
+
+```
+switch status {
+   ...
+   case let .success(token):
+      ...
+   case let .failure(reason, feedbackCode):
+      ...
+   ...
+}
+```
+
+In v8.0, the success and failure cases have been changed to allow for further information to be returned, and allow future extensibility for even more values to be returned in the future.
+
+You should be able to easily move from the v7 API to the v8 API simply as follows:
+
+```
+switch status {
+   ...
+   case let .success(result):
+      let token = result.token
+      ...
+   case let .failure(result):
+      let reason = result.reason
+      let feedbackCode = result.feedbackCode
+      ...
+   ...
+}
+```
+
 ### New connection callback statuses
 
 v8.0 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
 
-You must now implement new the `.connecting` and `.connected` statuses in the iProov callback.
-
-Objective-C users should also implement the relevant blocks.
+You must now implement new the `.connecting` and `.connected` statuses in the iProov callback. Objective-C users should also implement the relevant blocks.
 
 If you do not wish to implement your own custom UI for connecting and revert to the legacy behavior from v7.5 and earlier, you can opt-out of this new feature by setting `options.ui.useLegacyConnectingUI = true` which will continue to show the connecting indication within the iProov SDK itself.
 
