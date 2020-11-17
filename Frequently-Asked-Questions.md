@@ -73,6 +73,18 @@ Unfortunately neither Cocoapods nor Carthage currently support this behaviour, t
 
 You can track the development of this feature for Cocoapods [here](https://github.com/CocoaPods/CocoaPods/issues/9148) and for Carthage [here](https://github.com/Carthage/Carthage/pull/2881).
 
+## Help! I'm getting a Carthage error about "Incompatible Swift version"
+
+When installing iProov via Carthage, you may end up with an error similar to the following:
+
+```
+Incompatible Swift version - framework was built with 5.1.2 (swiftlang-1100.0.278 clang-1100.0.33.9) and the local version is 5.2.4 (swiftlang-1103.0.32.9 clang-1103.0.32.53).
+```
+
+**This error is wrong!** The fact that iProov was built with a different version of the Swift compiler is actually perfectly fine, as we support module stability. However, Carthage is overly strict with version checking which causes this false-positive error. This has been [an issue for over a year](https://github.com/Carthage/Carthage/issues/2887) with Carthage, and has still not been fixed.
+
+This is one of the reasons we advise using Cocoapods for dependency management instead of Carthage. You may be able to find a workaround to skip the unnecessary version checks, or if you cannot use Cocoapods then you can do a manual installation of the framework directly into Xcode.
+
 ## Help! My app crashes on launch with `__abort_with_payload`
 
 If you are using Cocoapods or Carthage, check you have applied the required workarounds to ensure that iProov's dependencies are built with the correct settings for modular stability.
@@ -89,9 +101,7 @@ The XCFramework can be used by Cocoapods users and for those who have opted for 
 
 ## Does iProov have plans to support Swift Package Manager?
 
-Swift Package Manager originally only supported source-only packages (i.e. open source projects). As of Swift 5.3, the maintainers have now [implemented support for binary packages in SwiftPM](https://github.com/apple/swift-evolution/blob/master/proposals/0272-swiftpm-binary-dependencies.md).
-
-Once Swift 5.3 and the associated toolchain has been released, we intend to support Swift Package Manager.
+Yes. As of SDK v8.0.0, iProov supports Swift Package Manager in Xcode 12 and above.
 
 ## Whilst developing, can I use iProov from the iOS Simulator?
 
