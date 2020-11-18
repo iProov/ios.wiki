@@ -101,7 +101,9 @@ The XCFramework can be used by Cocoapods users and for those who have opted for 
 
 ## Does iProov have plans to support Swift Package Manager?
 
-Yes. As of SDK v8.0.0, iProov supports Swift Package Manager in Xcode 12 and above.
+We would love to support Swift Package Manager, and whilst the latest version of SPM does now (at last!) support binary targets, there are still major obstacles to be overcome in terms of dynamically linking binary targets to their dependencies. We are still working on a solution... watch this space!
+
+In the meantime we recommend Cococapods for the simplest installation.
 
 ## Whilst developing, can I use iProov from the iOS Simulator?
 
@@ -186,6 +188,25 @@ done
 ```
 
 Check the box entitled "Run script only when installing" which means this script will only be executed when archiving.
+
+## Help! I get an error when running my app: `dyld: Symbol not found: ...`
+
+If iProov's dependencies are not built with the "Build Libraries for Distribution" option enabled, you will get `dyld` errors when running your app.
+
+A typical error in this case is as follows:
+
+```
+dyld: Symbol not found: _$s8SocketIO0A11ClientEventO10disconnectyA2CmFWC
+
+  Referenced from: /Users/me/Library/Developer/CoreSimulator/Devices/117048E7-4BE7-418B-AE3F-49C833078BF7/data/Containers/Bundle/Application/3BE3039D-3F9C-4249-9F17-4896DE96D7CA/MyApp.app/Frameworks/iProov.framework/iProov
+  Expected in: /Users/me/Library/Developer/CoreSimulator/Devices/117048E7-4BE7-418B-AE3F-49C833078BF7/data/Containers/Bundle/Application/3BE3039D-3F9C-4249-9F17-4896DE96D7CA/MyApp.app/Frameworks/SocketIO.framework/SocketIO
+ in /Users/me/Library/Developer/CoreSimulator/Devices/117048E7-4BE7-418B-AE3F-49C833078BF7/data/Containers/Bundle/Application/3BE3039D-3F9C-4249-9F17-4896DE96D7CA/MyApp.app/Frameworks/iProov.framework/iProov
+```
+
+The solution for this is to ensure that "Build Libraries for Distribution" is enabled when building iProov's dependencies (including SocketIO).
+
+If you are using Cocoapods 1.10.0 or newer and iProov SDK 8.0 or newer, this should happen automatically. If you are using older versions of Cocoapods or the iProov SDK, or you are using Carthage, then you should make sure you have applied the module stability workarounds to your Podfile, or the `carthage build` command. See the [installation instructions](https://github.com/iProov/ios#-installation) for further details.
+
 
 ## Can I use iProov from React Native/Xamarin/Cordova/Flutter/etc?
 
