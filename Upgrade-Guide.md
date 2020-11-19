@@ -2,6 +2,16 @@
 
 v8.0 is a major release and provides new APIs with breaking changes.
 
+### New connection callback statuses
+
+v8.0 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
+
+You must now implement new the `.connecting` and `.connected` statuses in the iProov callback. Objective-C users should also implement the relevant blocks.
+
+If you do not wish to implement your own custom UI for connecting and revert to the legacy behavior from v7.5 and earlier, you can opt-out of this new feature by setting `options.ui.useLegacyConnectingUI = true` which will continue to show the connecting indication within the iProov SDK itself.
+
+> **⚠️ NOTE:** the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
+
 ### Changes to `.success` & `.failure` statuses
 
 In v7.0, the `.success` and `.failure` cases provided additional contextual information (`token`/`reason`/`feedbackCode`) directly in their associated values:
@@ -19,7 +29,7 @@ switch status {
 
 In v8.0, the success and failure cases have been changed to allow for further information to be returned, and allow future extensibility for even more values to be returned in the future.
 
-You should be able to easily move from the v7 API to the v8 API simply as follows:
+You should be able to easily move from the v7 API (above) to the v8 API (below) simply as follows:
 
 ```
 switch status {
@@ -35,17 +45,7 @@ switch status {
 }
 ```
 
-### New connection callback statuses
-
-v8.0 introduces connection callbacks, which means that the iProov UI is not displayed until the connection to iProov's servers has been established. This means that you can keep the user in your app and provide the appropriate UI until the connection has been established.
-
-You must now implement new the `.connecting` and `.connected` statuses in the iProov callback. Objective-C users should also implement the relevant blocks.
-
-If you do not wish to implement your own custom UI for connecting and revert to the legacy behavior from v7.5 and earlier, you can opt-out of this new feature by setting `options.ui.useLegacyConnectingUI = true` which will continue to show the connecting indication within the iProov SDK itself.
-
-> **⚠️ NOTE:** the `useLegacyConnectingUI` is deprecated, and will be removed in a future version of the SDK. All customers are advised to adopt the new connection callbacks as soon as possible.
-
-### Handling failures & errors
+### Changes to failures & errors
 
 - `streamingError` has been renamed to `networkError`.
 
@@ -59,7 +59,13 @@ Due to the new connection callback statuses, `options.ui.loadingTintColor` optio
 
 ### Cocoapods users
 
-SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you can remove these pods from the workaround in your Podfile. Cocoapods 1.10 is due to be released very soon and will mean that this workaround is no longer required.
+#### If you are using Cocoapods 1.10.0 or newer (recommended)
+
+The `post_install` Podfile workaround is no longer required. You can remove it from your Podfile.
+
+#### If you are using Cocoapods 1.9.x or older
+
+SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you can remove these pods from the workaround in your Podfile.
 
 The new workaround is therefore as follows:
 
