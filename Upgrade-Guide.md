@@ -57,6 +57,10 @@ There is a new option called `options.ui.livenessTintColor`. Customers who are u
 
 Due to the new connection callback statuses, `options.ui.loadingTintColor` option has also been deprecated, as this only takes effect when the legacy connecting UI is displayed.
 
+### Changes to string localization
+
+String key names been updated to align with the Android & Web SDKs. There have also been new strings introduced to support Liveness Assurance. Please consult the updated [Localizable.strings](https://github.com/iProov/ios/blob/master/resources/Localizable.strings) file and ensure your localization keys and values match.
+
 ### Cocoapods users
 
 #### If you are using Cocoapods 1.10.0 or newer (recommended)
