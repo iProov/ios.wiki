@@ -113,6 +113,10 @@ The simple reason for this is because the iProov SDK requires access to the came
 
 We are looking at providing a fake camera input in a future SDK update to allow simulation of a dummy iProov claim. For the time being, if you attempt to iProov from the simulator, you will get a `cameraError`.
 
+## Does iProov support SwiftUI?
+
+Yes
+
 ## Help! I get "unknown attribute" errors when attempting to build my app on Xcode 11.3 or earlier
 
 If attempting to use the latest iProov SDK versions in Xcode 11.3 or earlier, you will get compiler errors such as:
