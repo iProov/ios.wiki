@@ -1,3 +1,7 @@
+## Upgrading to v8.1
+
+There are no code changes required to upgrade to v8.1.
+
 ## Upgrading to v8.0
 
 v8.0 is a major release and provides new APIs with breaking changes.
