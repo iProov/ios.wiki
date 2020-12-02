@@ -209,8 +209,7 @@ dyld: Symbol not found: _$s8SocketIO0A11ClientEventO10disconnectyA2CmFWC
 
 The solution for this is to ensure that "Build Libraries for Distribution" is enabled when building iProov's dependencies (including SocketIO).
 
-If you are using Cocoapods 1.10.0 or newer and iProov SDK 8.0 or newer, this should happen automatically. If you are using older versions of Cocoapods or the iProov SDK, or you are using Carthage, then you should make sure you have applied the module stability workarounds to your Podfile, or the `carthage build` command. See the [installation instructions](https://github.com/iProov/ios#-installation) for further details.
-
+If you are using Cocoapods or Carthage you should make sure you have applied the module stability workarounds to your Podfile, or the `carthage build` command. See the [installation instructions](https://github.com/iProov/ios#-installation) for further details.
 
 ## Can I use iProov from React Native/Xamarin/Cordova/Flutter/etc?
 
