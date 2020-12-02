@@ -63,12 +63,6 @@ String key names been updated to align with the Android & Web SDKs. There have a
 
 ### Cocoapods users
 
-#### If you are using Cocoapods 1.10.0 or newer (recommended)
-
-The `post_install` Podfile workaround is no longer required. You can remove it from your Podfile.
-
-#### If you are using Cocoapods 1.9.x or older
-
 SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you can remove these pods from the workaround in your Podfile.
 
 The new workaround is therefore as follows:
