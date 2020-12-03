@@ -20,7 +20,7 @@ If you do not wish to implement your own custom UI for connecting and revert to 
 
 In v7.0, the `.success` and `.failure` cases provided additional contextual information (`token`/`reason`/`feedbackCode`) directly in their associated values:
 
-```
+```swift
 switch status {
    ...
    case let .success(token):
@@ -33,9 +33,9 @@ switch status {
 
 In v8.0, the success and failure cases have been changed to allow for further information to be returned, and allow future extensibility for even more values to be returned in the future.
 
-You should be able to easily move from the v7 API (above) to the v8 API (below) simply as follows:
+You should be able to easily move from the v7 API (above) to the equivalent v8 API (below) simply as follows:
 
-```
+```swift
 switch status {
    ...
    case let .success(result):
