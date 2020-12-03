@@ -1,6 +1,6 @@
 ## Upgrading to v8.1
 
-There are no code changes required to upgrade to v8.1.
+The SDK will no longer stream to iProov's EU instance by default. You must now explicitly provide a streaming URL when launching an iProov claim.
 
 ## Upgrading to v8.0
 
