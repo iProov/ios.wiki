@@ -71,7 +71,7 @@ SwiftyJSON and KeychainAccess dependencies are no longer required. Therefore you
 
 The new workaround is therefore as follows:
 
-```
+```ruby
 post_install do |installer|
     installer.pods_project.targets.each do |target|
       if ['iProov', 'Socket.IO-Client-Swift', 'Starscream'].include? target.name
