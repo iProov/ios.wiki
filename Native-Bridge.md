@@ -2,7 +2,7 @@
 
 [iProov's Web SDK](https://github.com/iProov/web) provides a feature-complete implementation of iProov, developed purely in web technologies and runs in all modern browsers.
 
-However, until iOS 14.3, [iOS did not support camera access from WebView-based apps](https://bugs.webkit.org/show_bug.cgi?id=185448#c6). Therefore, if you have built a WKWebView-based app, you will find that the Web SDK fails to work properly.
+However, until iOS 14.3, [iOS did not support camera access from WebView-based apps](https://bugs.webkit.org/show_bug.cgi?id=185448#c6). Therefore, if you have built a WKWebView-based app, you will find that the Web SDK fails to work properly, either if using iOS < 14.3, or integrating iProov Web <3.1.0.
 
 To solve this issue, starting with iOS SDK v7.3 and Web SDK (previously known as HTML5) 2.0, we now provide a **Native Bridge** which will seamlessly launch the native iOS SDK from your WebView-based app, iProov the user, and then transparently deliver the callbacks to your WebView-based app.
 
