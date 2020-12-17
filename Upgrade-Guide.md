@@ -111,7 +111,7 @@ The XCFramework distribution of iProov is now the default for Cocoapods users. T
 
    The new Podfile workaround is therefore as follows:
 
-   ```
+   ```ruby
    post_install do |installer|
        installer.pods_project.targets.each do |target|
          if ['iProov', 'KeychainAccess', 'Socket.IO-Client-Swift', 'Starscream', 'SwiftyJSON'].include? target.name
@@ -135,7 +135,7 @@ There are no code changes required to upgrade to v7.3.
 
 Due to the addition of module stability, you must add the following workaround to the bottom of your Podfile:
 
-```
+```ruby
 post_install do |installer|
     installer.pods_project.targets.each do |target|
       if ['KeychainAccess', 'Socket.IO-Client-Swift', 'Starscream', 'SwiftyJSON'].include? target.name
@@ -208,7 +208,7 @@ Follow the following steps to upgrade your app from v6 to v7:
 
 1. **If you are upgrading from v6.2.1 or earlier:** You first need to remove the workaround for Socket.IO-Client-Swift being compiled in Swift 3.x. You should **delete** the following code from your `Podfile`:
 
-```
+```ruby
 post_install do |installer|
     installer.pods_project.targets.each do |target|
         if target.name == 'Socket.IO-Client-Swift'
