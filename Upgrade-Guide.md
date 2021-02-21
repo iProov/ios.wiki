@@ -4,7 +4,7 @@
 
 All users of Carthage should take note of the [updated installation instructions](https://github.com/iProov/ios#carthage). Now that Carthage 0.37.0 has been released and offers (limited) support for XCFrameworks, you should choose whether to migrate to XCFrameworks (recommended) or remain with traditional universal (fat) frameworks.
 
-The installation instructions now also include a workaround for those Carthage users on Xcode 12. Cocoapods installation is entirely unaffected by these changes.
+The installation instructions now also include a workaround for those Carthage users remaining with universal frameworks on Xcode 12. Cocoapods installation is entirely unaffected by these changes.
 
 ## Upgrading to v8.1
 
