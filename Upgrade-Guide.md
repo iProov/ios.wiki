@@ -1,3 +1,11 @@
+## Upgrading to v8.2
+
+### Carthage users
+
+All users of Carthage should take note of the [updated installation instructions](https://github.com/iProov/ios#carthage). Now that Carthage 0.37.0 has been released and offers (limited) support for XCFrameworks, you should choose whether to migrate to XCFrameworks (recommended) or remain with traditional universal (fat) frameworks.
+
+The installation instructions now also include a workaround for those Carthage users on Xcode 12. Cocoapods installation is entirely unaffected by these changes.
+
 ## Upgrading to v8.1
 
 The SDK will no longer stream to iProov's EU instance by default. You must now explicitly provide a streaming URL when launching an iProov claim.
