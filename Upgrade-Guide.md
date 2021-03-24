@@ -1,3 +1,9 @@
+## Upgrading to v8.3
+
+There are no code changes required to upgrade to v8.3.
+
+Please note that the next major release of the iOS SDK (v9.0) will drop support for iOS 9.
+
 ## Upgrading to v8.2
 
 ### Carthage users
