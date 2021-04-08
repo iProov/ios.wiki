@@ -19,8 +19,8 @@ The SDK can also pin to multiple certificates, which may be useful in certain ci
 > If you have a .cer file, this can be converted to .der with the following command:
 > 
 > ```bash
-openssl x509 -in {cert.crt} -outform der -out {cert.der}
-```
+> openssl x509 -in {cert.crt} -outform der -out {cert.der}
+> ```
 
 The process for determining the validity of pinned certificates is as follows:
 
