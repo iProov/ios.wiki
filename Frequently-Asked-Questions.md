@@ -1,3 +1,37 @@
+## How does certificate pinning work?
+
+[Certificate pinning](https://owasp.org/www-community/controls/Certificate_and_Public_Key_Pinning) is the process of associating a host with their expected certificate or public key. This serves to increase security by protecting against certificate missusance, CA compromise, or, more commonly, man-in-the-middle attacks.
+
+By default, the iProov Biometrics SDK will pin to the public key of iProov's intermediate certificate provided by AlphaSSL, which is used by *iproov.me*, the hostname of our global streaming platform.
+
+The iProov SDK also has the ability to set a custom certificate to pin to, for example if you are using your own reverse proxy for streaming. The provided certificate(s) should be added to your app bundle as a DER-encoded X.509 certificate.
+
+Remember: The iProov SDK pins to the **public key** of the certificate.
+
+A custom pinning certificate can be specified as follows:
+
+```swift
+options.network.certificates = [Bundle.main.path(forResource: "custom_cert", ofType: "der")!]
+```
+
+The SDK can also pin to multiple certificates, which may be useful in certain circumstances.
+
+> If you have a .cer file, this can be converted to .der with the following command:
+> 
+> ```bash
+openssl x509 -in {cert.crt} -outform der -out {cert.der}
+```
+
+The process for determining the validity of pinned certificates is as follows:
+
+1. The domain name of the pinning certificate(s) are checked against the host domain.
+
+2. The public key of the pinning certificate(s) are extracted and compared against the public keys of each certificate in the host's chain.
+
+If any of the certificates in the host's chain have the same public key as any of the pinning certificates - and the domain matches - the connection is allowed.
+
+Certificate pinning can also be disabled entirely which may be useful for testing and development, **however this is strongly discouraged for production apps**.
+
 ## How can I translate the SDK/customize the strings?
 
 Please consult our dedicated [Localization Guide](https://github.com/iProov/ios/wiki/Localization).
