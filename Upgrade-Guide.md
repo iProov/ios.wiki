@@ -6,7 +6,7 @@ Upgrading to SDK v9 will be very straightforward for most customers, with minima
 
 Support has been dropped for iOS 9. The SDK now supports iOS 10+ only.
 
-> If you wish to continue supporting iOS 9, you can use the `#if canImport(iProov)` compiler control statement to conditionally import iProov on iOS 10+ devices only.
+> If your app still needs to support iOS 9, you can use the `#if canImport(iProov)` compiler control statement to conditionally import iProov on iOS 10+ devices only.
 
 ### Changes to UI customization
 
