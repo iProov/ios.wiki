@@ -1,3 +1,37 @@
+## Upgrading to v9
+
+Upgrading to SDK v9 will be very straightforward for most customers, with minimal breaking changes.
+
+### Support dropped for iOS 9
+
+Support has been dropped for iOS 9. The SDK now supports iOS 10+ only.
+
+> If you wish to continue supporting iOS 9, you can use the `#if canImport(iProov)` compiler control statement to conditionally import iProov on iOS 10+ devices only.
+
+### Changes to UI customization
+
+The paths of various UI customization options has been updated to separate the Genuine Presence and Liveness Assurance UI options:
+
+| Old name | New name |
+|---|---|
+| `options.ui.notReadyTintColor` | `options.ui.genuinePresenceAssurance.notReadyTintColor` |
+| `options.ui.readyTintColor` | `options.ui.genuinePresenceAssurance.readyTintColor` |
+| `options.ui.progressBarColor` | `options.ui.genuinePresenceAssurance.progressBarColor` |
+| `options.ui.livenessTintColor` | `options.ui.livenessAssurance.primaryTintColor` |
+| `options.ui.livenessScanningTintColor` | `options.ui.livenessAssurance.secondaryTintColor` |
+
+### Removal of deprecated features
+
+`options.ui.useLegacyConnectingUI` and the corresponding `options.ui.loadingTintColor` were deprecated in v8 and have now been removed from the SDK.
+
+If you have not yet migrated to [the new connection callback status introduced in v8](https://github.com/iProov/ios/wiki/Upgrade-Guide#new-connection-callback-statuses), you should now do so.
+
+## Upgrading to v8.4
+
+There are no code changes required to upgrade to v8.3.
+
+Please note that the next major release of the iOS SDK (v9.0) will drop support for iOS 9.
+
 ## Upgrading to v8.3
 
 There are no code changes required to upgrade to v8.3.
