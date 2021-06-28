@@ -26,7 +26,7 @@ The paths of various UI customization options has been updated to separate the G
 
 `options.ui.scanLineDisabled` has also been removed. It is no longer possible to disable the scan-line during flashing in Genuine Presence Assurance claims.
 
-### Objective-C name changes
+### Objective-C name changes
 
 To prevent name clashes with classes that may already exist within your app or other dependencies, all iProov SDK Objective-C class names are now prefixed with `IP`:
 
