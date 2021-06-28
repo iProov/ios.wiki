@@ -1,4 +1,4 @@
-## Upgrading to v9
+## Upgrading to v9.0
 
 Upgrading to SDK v9 will be very straightforward for most customers, with minimal breaking changes.
 
