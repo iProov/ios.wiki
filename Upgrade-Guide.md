@@ -8,7 +8,7 @@ Support has been dropped for iOS 9. The SDK now supports iOS 10+ only.
 
 > If your app still needs to support iOS 9, you can use the `#if canImport(iProov)` compiler control statement to conditionally import iProov on iOS 10+ devices only.
 
-### Changes to UI customization
+### Changes to UI customization options
 
 The paths of various UI customization options has been updated to separate the Genuine Presence and Liveness Assurance UI options:
 
@@ -20,11 +20,28 @@ The paths of various UI customization options has been updated to separate the G
 | `options.ui.livenessTintColor` | `options.ui.livenessAssurance.primaryTintColor` |
 | `options.ui.livenessScanningTintColor` | `options.ui.livenessAssurance.secondaryTintColor` |
 
-### Removal of deprecated features
+### Removal of obsolete options
 
-`options.ui.useLegacyConnectingUI` and the corresponding `options.ui.loadingTintColor` were deprecated in v8 and have now been removed from the SDK.
+`options.ui.useLegacyConnectingUI` and the corresponding `options.ui.loadingTintColor` were deprecated in v8 and have now been removed from the SDK. If you have not yet migrated to [the new connection callback status introduced in v8](https://github.com/iProov/ios/wiki/Upgrade-Guide#new-connection-callback-statuses), you should now do so.
 
-If you have not yet migrated to [the new connection callback status introduced in v8](https://github.com/iProov/ios/wiki/Upgrade-Guide#new-connection-callback-statuses), you should now do so.
+`options.ui.scanLineDisabled` has also been removed. It is no longer possible to disable the scan-line during flashing in Genuine Presence Assurance claims.
+
+### Objective-C name changes
+
+To prevent name clashes with classes that may already exist within your app or other dependencies, all iProov SDK Objective-C class names are now prefixed with `IP`:
+
+| Old name | New name |
+|---|---|
+| `IProov` | `IProov` |
+| `Options` | `IPOptions` |
+| `UIOptions` | `IPUIOptions` |
+| `NetworkOptions` | `IPNetworkOptions` |
+| `CaptureOptions` | `IPCaptureOptions` |
+| `Filter` | `IPFilter` |
+| `SuccessResult` | `IPSuccessResult` |
+| `FailureResult` | `IPFailureResult` |
+
+Please note that these changes affect Objective-C users only, the Swift class names remain unchanged.
 
 ## Upgrading to v8.4
 
