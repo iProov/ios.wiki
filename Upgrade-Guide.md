@@ -20,11 +20,31 @@ The paths of various UI customization options has been updated to separate the G
 | `options.ui.livenessTintColor` | `options.ui.livenessAssurance.primaryTintColor` |
 | `options.ui.livenessScanningTintColor` | `options.ui.livenessAssurance.secondaryTintColor` |
 
-### Removal of obsolete options
+### Changes to error handling
 
-`options.ui.useLegacyConnectingUI` and the corresponding `options.ui.loadingTintColor` were deprecated in v8 and have now been removed from the SDK. If you have not yet migrated to [the new connection callback status introduced in v8](https://github.com/iProov/ios/wiki/Upgrade-Guide#new-connection-callback-statuses), you should now do so.
+SDK v9 simplifies error handling by removing the `.encoderError`, `.cameraError` and `.lightingModelError` errors and replaces them with a new `.unexpectedError` error case which is designed to handle all current and future unexpected and unrecoverable errors.
 
-`options.ui.scanLineDisabled` has also been removed. It is no longer possible to disable the scan-line during flashing in Genuine Presence Assurance claims.
+### Updated strings for localization
+
+Due to removal of the above error types, the following strings have been **removed** from the SDK, and no longer require localizations:
+
+- `IProov_ErrorEncoder`
+- `IProov_ErrorEncoderUnknownMessage`
+- `IProov_ErrorEncoderCodeMessage`
+- `IProov_ErrorLightingModel`
+- `IProov_ErrorCamera`
+
+There is also the introduction of the following new string, along with the default English text:
+
+- `IProov_ErrorUnexpected` - "Unexpected error"
+
+### Removal of redundant options
+
+- `options.ui.useLegacyConnectingUI` and the corresponding `options.ui.loadingTintColor` were deprecated in v8 and have now been removed from the SDK. If you have not yet migrated to [the new connection callback status introduced in v8](https://github.com/iProov/ios/wiki/Upgrade-Guide#new-connection-callback-statuses), you are now required to do so.
+
+- `options.ui.scanLineDisabled` has been removed. It is no longer possible to disable the scan-line during flashing in Genuine Presence Assurance claims.
+
+- `options.network.certificatePinningDisabled` has been removed. If you wish to disable certificate pinning (which should never be done for production apps!) you can now achieve this by simply passing an empty array to `options.network.certificates` instead.
 
 ### Objective-C name changes
 
