@@ -14,6 +14,7 @@ The paths of various UI customization options has been updated to separate the G
 
 | Old name | New name |
 |---|---|
+| `options.ui.autoStartDisabled` | `options.ui.genuinePresenceAssurance.autoStartDisabled` |
 | `options.ui.notReadyTintColor` | `options.ui.genuinePresenceAssurance.notReadyTintColor` |
 | `options.ui.readyTintColor` | `options.ui.genuinePresenceAssurance.readyTintColor` |
 | `options.ui.progressBarColor` | `options.ui.genuinePresenceAssurance.progressBarColor` |
