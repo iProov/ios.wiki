@@ -16,6 +16,8 @@ DYLD_INSERT_LIBRARIES=/Developer/usr/lib/libBacktraceRecording.dylib:/Developer/
 
 This seems to be an issue in the Xcode 12.5 toolchain, which is being triggered by Starscream (one of our dependencies). We are not the only binary framework experiencing this issue.
 
-The issue remains under investigation and resolution, for the time being if you are experiencing this issue you should upgrade to Xcode 12.5.
+The issue remains under active investigation.
+
+For the time being if you are experiencing this issue you should upgrade to Xcode 12.5.
 
 > 💡 If you have any additional insights to provide regarding the above issues, please [contact support](mailto:support@iproov.com), referencing the MOB number.
