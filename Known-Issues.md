@@ -1,4 +1,4 @@
-## Known issues in v7.0.0
+## v7.0.0
 
 #### MOB-658: dyld crash on launch when apps are built in Xcode versions earlier than Xcode 12.5
 
