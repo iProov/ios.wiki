@@ -64,6 +64,22 @@ To prevent name clashes with classes that may already exist within your app or o
 
 Please note that these changes affect Objective-C users only, the Swift class names remain unchanged.
 
+### Carthage changes
+
+Carthage users need to upgrade their version of Socket.IO, this will not happen automatically.
+
+Change the following line of your Cartfile:
+
+```
+github "socketio/socket.io-client-swift" == 15.2.0
+```
+
+To:
+
+```
+github "socketio/socket.io-client-swift" == 16.0.1
+```
+
 ## Upgrading to v8.4
 
 There are no code changes required to upgrade to v8.3.
