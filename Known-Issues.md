@@ -8,7 +8,7 @@ There are no known issues the latest SDK version
 
 #### MOB-658: dyld crash on launch when apps are built in Xcode versions earlier than Xcode 12.5
 
-When running SDK v7 on Xcode versions earlier than Xcode 12.5, you will get an error when running the app:
+When running SDK v7.0.0 on Xcode versions earlier than Xcode 12.5, you will get an error when running the app:
 
 ```
 dyld: Symbol not found: __ZN5swift34swift50override_conformsToProtocolEPKNS_14TargetMetadataINS_9InProcessEEEPKNS_24TargetProtocolDescriptorIS1_EEPFPKNS_18TargetWitnessTableIS1_EES4_S8_E
