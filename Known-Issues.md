@@ -1,4 +1,10 @@
-## v7.0.0
+## Known issues in the latest SDK version
+
+There are no known issues the latest SDK version
+
+## Known issues in previous SDK versions
+
+### v7.0.0
 
 #### MOB-658: dyld crash on launch when apps are built in Xcode versions earlier than Xcode 12.5
 
@@ -16,8 +22,6 @@ DYLD_INSERT_LIBRARIES=/Developer/usr/lib/libBacktraceRecording.dylib:/Developer/
 
 This seems to be an issue in the Xcode 12.5 toolchain, which is being triggered by Starscream (one of our dependencies). We are not the only binary framework experiencing this issue.
 
-The issue remains under active investigation.
-
-For the time being if you are experiencing this issue you should upgrade to Xcode 12.5.
+You should either upgrade to Xcode 12.5, or upgrade to SDK v7.0.1 or newer which is built against Xcode 12.4 and does not exhibit this issue.
 
 > 💡 If you have any additional insights to provide regarding the above issues, please [contact support](mailto:support@iproov.com), referencing the MOB number.
