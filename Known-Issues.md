@@ -1,6 +1,6 @@
 ## Known issues in the latest SDK version
 
-There are no known issues the latest SDK version
+There are no known issues in the latest SDK version
 
 ## Known issues in previous SDK versions
 
