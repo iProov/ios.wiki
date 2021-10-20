@@ -1,6 +1,6 @@
-The following guidance applies to users using:
+The following guidance applies to users of:
 
-* Xcode 13.0 or above
+* Xcode 13.0 or above, and
 * iProov iOS Biometrics SDK 9.0.1 or below
 
 ***
