@@ -1,6 +1,6 @@
 The following guidance applies to users using:
 
-* Xcode 13 or above
+* Xcode 13.0 or above
 * iProov iOS Biometrics SDK 9.0.1 or below
 
 ***
