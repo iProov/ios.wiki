@@ -19,6 +19,10 @@ We have prepared answers to a few questions you may have:
 
 No. This issue only affects Xcode 13.
 
+### I'm using iProov iOS Biometrics SDK 9.1 or newer. Am I affected?
+
+No. This issue only affects iProov SDK less than 9.1.
+
 ### I don't use the Xcode GUI to distribute my app, I'm using xcodebuild, fastlane or another CLI tool. What should I do?
 
 You must set manageAppVersionandBuildNumber to false in your exportOptions.plist.
