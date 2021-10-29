@@ -1,8 +1,12 @@
 ## Known issues in the latest SDK version
 
-Users of Xcode 13 must follow the [Guidance for users of Xcode 13](https://github.com/iProov/ios/wiki/Guidance-for-users-of-Xcode-13).
+There are no known issues in the latest SDK version
 
 ## Known issues in previous SDK versions
+
+### All versions prior to v9.1
+
+Users of Xcode 13 must follow the [Guidance for users of Xcode 13](https://github.com/iProov/ios/wiki/Guidance-for-users-of-Xcode-13).
 
 ### v9.0.0
 
