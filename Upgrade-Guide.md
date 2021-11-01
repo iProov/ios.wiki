@@ -1,6 +1,6 @@
 ## Upgrading to v9.1
 
-### Changes to certificate pinning
+### Changes to certificate pinning
 
 `options.network.certificates` has changed type from `[String]` to `[Any]`. It is now possible to pass a mixed array containing elements of either:
 
