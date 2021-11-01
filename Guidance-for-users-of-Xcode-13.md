@@ -25,13 +25,13 @@ No. This issue only affects iProov SDK less than 9.1.
 
 ### I don't use the Xcode GUI to distribute my app, I'm using xcodebuild, fastlane or another CLI tool. What should I do?
 
-You must set manageAppVersionandBuildNumber to false in your exportOptions.plist.
+You must set `manageAppVersionandBuildNumber` to `false` in your exportOptions.plist.
 
-You can also pass this directly to xcodebuild with the -exportOptionsPlist option.
+You can also pass this directly to `xcodebuild` with the `-exportOptionsPlist` option.
 
 ### I plan to upgrade to Xcode 13 soon, but I don't want to upgrade to iProov SDK v9.1 yet, what should I do?
 
-You must ensure that "Manage Version and Build Number" is unchecked for every release you make, until you upgrade to SDK v9.1. We would encourage you to upgrade to SDK v9.1 as soon as possible after it is released.
+You must ensure that _"Manage Version and Build Number"_ is unchecked for every release you make, until you upgrade to SDK v9.1. We would encourage you to upgrade to SDK v9.1 as soon as possible after it is released.
 
 ### Does this issue affect iOS 15 devices?
 
@@ -41,7 +41,7 @@ The issue is related to Xcode as it is a distribution-related issue, it is not s
 
 We are aware of a small number of customers who have already gone live with apps built with Xcode 13. Our Customer Success team will reach out to affected customers directly with further details.
 
-If you have an app currently in review or pending release submitted from Xcode 13, then we would kindly request you re-submit your app with the "Manage Version and Build Number" option unchecked.
+If you have an app currently in review or pending release submitted from Xcode 13, then we would kindly request you re-submit your app with the _"Manage Version and Build Number"_ option unchecked.
 
 ### Where can I find further details about this issue?
 
