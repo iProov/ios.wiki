@@ -4,8 +4,8 @@
 
 `options.network.certificates` has changed type from `[String]` to `[Any]`. It is now possible to pass a mixed array containing elements of either:
 
-- `String` values (existing behaviour) - these will be treated as paths to the certificate (included in the app bundle)
-- `Data` values (new behaviour) - these will be treated as the certificates themselves
+- `String` values (existing behaviour) - these will be treated as paths to the certificate (included in the app bundle).
+- `Data` values (new behaviour) - these will be treated as the certificates themselves.
 
 ## Upgrading to v9.0
 
