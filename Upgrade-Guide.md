@@ -1,5 +1,13 @@
 ## Upgrading to v9.1
 
+### Xcode compatibility
+
+Users of Xcode 13 should immediately upgrade to SDK v9.1 or follow the [Guidance for Users of Xcode 13](https://github.com/iProov/ios/wiki/Guidance-for-users-of-Xcode-13).
+
+Users of prior versions of Xcode, please be aware that a future version of the iProov SDK will drop support for Xcode <13. Starting April 2022, all iOS and iPadOS apps submitted to the App Store must be built with Xcode 13.
+
+You are therefore advised to upgrade to Xcode 13 at your earliest convenience.
+
 ### Changes to certificate pinning
 
 `options.network.certificates` has changed type from `[String]` to `[Any]`. It is now possible to pass a mixed array containing elements of either:
