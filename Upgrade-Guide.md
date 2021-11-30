@@ -1,3 +1,9 @@
+## Upgrading to v9.2
+
+There are no code changes required to upgrade to v9.2.
+
+Please note that the iOS SDK will soon drop support for Xcode 12. You are advised to upgrade to Xcode 13 at your earliest convenience.
+
 ## Upgrading to v9.1
 
 ### Xcode compatibility
