@@ -20,6 +20,8 @@ Please consult the following table to determine which Native Bridge version is s
 | SDK v7.3 and v7.4  | Native Bridge 1.0 | >=2.0.0 <3.0.0 |
 | SDK v7.5 and newer | Native Bridge 2.0 | >=2.1.0        |
 
+NOTE: Only iOS SDK v9.1 and newer support Native Bridge when launched from within an IFrame.
+
 ## Installation
 
 ### Installation (web)
