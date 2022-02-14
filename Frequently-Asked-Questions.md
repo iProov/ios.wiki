@@ -253,3 +253,21 @@ At this point in time, we do not currently officially support any other cross-pl
 ## Does the iProov SDK support bitcode?
 
 Yes, the SDK has full support for bitcode.
+
+## Does the iProov SDK support landscape orientation?
+
+No. The iProov SDK currently only supports portrait orientation.
+
+## Does the iProov SDK run on iPad?
+
+Yes, the SDK will run on iPad, however you should take special care around multitasking (Slide Over/Split View). There are two important side-effects to consider when an iPadOS app allows multitasking:-
+
+1. When multitasking is enabled, the conventional rules around auto-rotation and orientation do not apply. All interface orientations are supported, and this is a problem as the iProov SDK does not support landscape orientations.
+2. Also, iPadOS does not allow camera access whilst an app is multitasking.
+
+To disable multitasking, you must either:
+
+1. Set `UIRequiresFullScreen=YES` in your `Info.plist`, or
+2. Remove one or more orientations from `UISupportedInterfaceOrientations~ipad` (you must not remove `UIInterfaceOrientationPortrait`)
+
+This behaviour will be improved in a future SDK upgrade with the detection of multitasking being enabled and an appropriate error being raised.
