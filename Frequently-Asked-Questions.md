@@ -266,10 +266,10 @@ No. The iProov SDK currently only supports portrait orientation.
 
 ## Does the iProov SDK run on iPad?
 
-Yes, the SDK will run on iPad, however you should take special care around multitasking (Slide Over/Split View). There are two important side-effects to consider when an iPadOS app allows multitasking:-
+Yes, the SDK will run on iPad, however in order to avoid various usability issues, you must disable multitasking (Slide Over/Split View):
 
 1. When multitasking is enabled, the conventional rules around auto-rotation and orientation do not apply. All interface orientations are supported, and this is a problem as the iProov SDK does not support landscape orientations.
-2. Also, iPadOS does not allow camera access whilst an app is multitasking.
+2. iPadOS does not allow camera access whilst an app is multitasking.
 
 To disable multitasking, you must either:
 
