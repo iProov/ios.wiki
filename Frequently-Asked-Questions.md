@@ -252,7 +252,7 @@ If you are using Cocoapods or Carthage you should make sure you have applied the
 
 ## Can I use iProov from React Native/Xamarin/Cordova/Flutter/etc?
 
-We currently support Xamarin. Further details can be found [here](https://github.com/iProov/xamarin).
+We currently support [Xamarin](https://github.com/iProov/xamarin) and [Flutter](https://github.com/iProov/flutter). Follow the links to learn more.
 
 At this point in time, we do not currently officially support any other cross-platform development platform. If you wish to express an interest in iProov being made available on other platforms, we'd love to hear from you! Please contact [support@iproov.com](mailto:support@iproov.com).
 
