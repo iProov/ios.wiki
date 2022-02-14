@@ -4,7 +4,7 @@
 
 By default, the iProov Biometrics SDK will pin to the public key of iProov's intermediate certificate provided by AlphaSSL, which is used by *iproov.me*, the hostname of our global streaming platform.
 
-The iProov SDK also has the ability to set a custom certificate to pin to, for example if you are using your own reverse proxy for streaming. The provided certificate(s) should be added to your app bundle as a DER-encoded X.509 certificate.
+The iProov SDK also has the ability to set a custom certificate to pin to, for example if you are using your own reverse proxy for streaming. The provided certificate(s) should be added to your app bundle as a DER-encoded X.509 certificate. In SDK v9.1.0 and above, you can also now pass certificates directly as `Data`, if you prefer.
 
 Remember: The iProov SDK pins to the **public key** of the certificate.
 
@@ -12,6 +12,12 @@ A custom pinning certificate can be specified as follows:
 
 ```swift
 options.network.certificates = [Bundle.main.path(forResource: "custom_cert", ofType: "der")!]
+```
+
+Or (SDK v9.1.0+):
+
+```swift
+options.network.certificates = [Data(base64Encoded: "...")!]
 ```
 
 The SDK can also pin to multiple certificates, which may be useful in certain circumstances.
