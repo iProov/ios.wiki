@@ -1,3 +1,19 @@
+## Upgrading to v9.3
+
+### Xcode compatibility
+
+SDK v9.3 requires Xcode 13.0 or above. Users of Xcode 12 should upgrade to Xcode 13, or continue using SDK v9.2.
+
+### New option: `options.ui.floatingPromptEnabled`
+
+The iProov Biometrics SDK now has a new UI which floats the instructions prompt over the user's face instead of containing it within the footer bar. By default, the new UI is disabled. To enable it, you can set `options.ui.floatingPromptEnabled = true`.
+
+### Deprecated option: `options.ui.footerTextColor`
+
+`options.ui.footerTextColor` is deprecated. You should now use `options.ui.promptTextColor` instead which will apply the text color to either the floating prompt (new UI) or footer prompt (existing UI) depending on the setting of `options.ui.floatingPromptEnabled`.
+
+For backwards-compatibility purposes, `options.ui.footerTextColor` is automatically bridged to `option.ui.promptTextColor` for both getting and setting.
+
 ## Upgrading to v9.2
 
 There are no code changes required to upgrade to v9.2.
