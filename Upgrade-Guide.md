@@ -8,10 +8,6 @@ SDK v9.3 requires Xcode 13.0 or above. Users of Xcode 12 should upgrade to Xcode
 
 The iProov Biometrics SDK now has a new UI which floats the instructions prompt over the user's face instead of containing it within the footer bar. By default, the new UI is disabled. To enable it, you can set `options.ui.floatingPromptEnabled = true`.
 
-### Updated option: `options.network.certificates`
-
-The type of this option has been changed from `[Any]` to `[AnyHashable]`. This should not affect most implementations.
-
 ### Deprecated option: `options.ui.footerTextColor`
 
 `options.ui.footerTextColor` is deprecated. You should now use `options.ui.promptTextColor` instead which will apply the text color to either the floating prompt (new UI) or footer prompt (existing UI) depending on the setting of `options.ui.floatingPromptEnabled`.
