@@ -14,6 +14,10 @@ The iProov Biometrics SDK now has a new UI which floats the instructions prompt 
 
 For backwards-compatibility purposes, `options.ui.footerTextColor` is automatically bridged to `option.ui.promptTextColor` for both getting and setting.
 
+### Carthage improvements
+
+Developers using Carthage are strongly recommended to upgrade to [Carthage v0.38.0](https://github.com/Carthage/Carthage/releases/tag/0.38.0) which has full support for XCFrameworks. iProov SDK v9.3.1 has full support for XCFrameworks when using Carthage v0.38.0, automatic fallback to universal frameworks for v0.37.0 and earlier and an improved workaround script for Xcode 13. See the updated documentation for details.
+
 ## Upgrading to v9.2
 
 There are no code changes required to upgrade to v9.2.
