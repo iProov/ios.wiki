@@ -4,7 +4,7 @@
 
 SDK v9.4 introduces various new UI customization options for additional flexibility in the iProov UI:
 
-* `.ui.floatingPromptRoundedCorners` - specifies whether the floating prompt should have rounded or square corners (default `false`)
+* `.ui.floatingPromptRoundedCorners` - specifies whether the floating prompt should have rounded or square corners (default `true`)
 * `.ui.genuinePresenceAssurance.readyFloatingPromptBackgroundColor` - background color used for the floating prompt in the GPA "ready" state
 * `.ui.genuinePresenceAssurance.notReadyFloatingPromptBackgroundColor` - background color used for the floating prompt in the GPA "not ready" state
 * `.ui.genuinePresenceAssurance.readyOverlayStrokeColor` - stroke color used for the oval and reticle lines in the GPA "ready" state
