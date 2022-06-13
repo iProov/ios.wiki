@@ -14,13 +14,13 @@ SDK v9.4 introduces various new UI customization options for additional flexibil
 
 Note that the default for all new colors is `nil`. When set to `nil`, the existing pre-9.4 color scheme rules will be automatically applied.
 
-### Swift Package Manager
+### Swift Package Manager
 
 The iProov iOS Biometrics SDK now supports Swift Package Manager. Consult the [README](https://github.com/iProov/ios#swift-package-manager) for installation instructions.
 
 Please note that we continue to recommend Cocoapods for the easiest and simplest installation.
 
-### Example app
+### Example app
 
 The method of specifying credentials for the Example app has changed. Previously, credentials were set directly in `ViewController.swift`.
 
