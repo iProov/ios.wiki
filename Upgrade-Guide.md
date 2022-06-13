@@ -2,7 +2,7 @@
 
 ### New UI customization options
 
-SDK v9.4 introduces various new UI customization options for additional flexibility in the iProov UI.
+SDK v9.4 introduces various new UI customization options for additional flexibility in the iProov UI:
 
 * `.ui.floatingPromptRoundedCorners` - specifies whether the floating prompt should have rounded or square corners (default `false`)
 * `.ui.genuinePresenceAssurance.readyFloatingPromptBackgroundColor` - background color used for the floating prompt in the GPA "ready" state
