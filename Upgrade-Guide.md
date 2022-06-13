@@ -1,3 +1,53 @@
+## Upgrading to v9.4
+
+### New UI customization options
+
+SDK v9.4 introduces various new UI customization options for additional flexibility in the iProov UI.
+
+* `.ui.floatingPromptRoundedCorners` - specifies whether the floating prompt should have rounded or square corners (default `false`)
+* `.ui.genuinePresenceAssurance.readyFloatingPromptBackgroundColor` - background color used for the floating prompt in the GPA "ready" state
+* `.ui.genuinePresenceAssurance.notReadyFloatingPromptBackgroundColor` - background color used for the floating prompt in the GPA "not ready" state
+* `.ui.genuinePresenceAssurance.readyOverlayStrokeColor` - stroke color used for the oval and reticle lines in the GPA "ready" state
+* `.ui.genuinePresenceAssurance.notReadyOverlayStrokeColor` - stroke color used for the oval and reticle lines in the GPA "not ready" state
+* `.ui.livenessAssurance.floatingPromptBackgroundColor` - background color used for the floating prompt for LA transactions
+* `.ui.livenessAssurance.overlayStrokeColor` - stroke color used for the oval and reticle lines for LA transactions
+
+Note that the default for all new colors is `nil`. When set to `nil`, the existing pre-9.4 color scheme rules will be automatically applied.
+
+### Swift Package Manager
+
+The iProov iOS Biometrics SDK now supports Swift Package Manager. Consult the [README](https://github.com/iProov/ios#swift-package-manager) for installation instructions.
+
+Please note that we continue to recommend Cocoapods for the easiest and simplest installation.
+
+### Example app
+
+The method of specifying credentials for the Example app has changed. Previously, credentials were set directly in `ViewController.swift`.
+
+Starting in SDK v9.4, the file `Credentials.example.swift` should be renamed to `Credentials.swift` and then updated with your API credentials.
+
+### API client
+
+The API client was previously hosted separately in the [ios-api-client repository](https://github.com/iProov/ios-api-client).
+
+Starting in SDK v9.4, the API client is now hosted in the [iProovAPIClient folder in this repository](https://github.com/iProov/ios/tree/master/iProovAPIClient).
+
+The API client is still v1.1.0 and remains unchanged aside from some minor documentation updates and code formatting.
+
+If you are using the iProov iOS API Client, you should update your Podfile from:
+
+```
+pod 'iProovAPIClient', :git => 'https://github.com/iProov/ios-api-client.git'
+```
+
+to:
+
+```
+pod 'iProovAPIClient', :podspec => 'https://raw.githubusercontent.com/iProov/ios/master/iProovAPIClient/iProovAPIClient.podspec'
+```
+
+Remember that the iProov iOS API Client is for development and debugging only. You should never embed your API secret within a production app.
+
 ## Upgrading to v9.3
 
 ### Xcode compatibility
