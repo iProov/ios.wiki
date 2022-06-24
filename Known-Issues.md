@@ -12,6 +12,8 @@ You may also receive other build errors, such as:
 
 This appears to be a bug impacting module stability in Xcode 14.0 and has been reported to Apple. Unfortunately, we are not aware of any workarounds to this issue, and are awaiting further information, or a fix from Apple. At the time of writing, both beta 1 and beta 2 of Xcode 14.0 are impacted.
 
+You can track public progress on this issue on the Apple Developer Forums, [here](https://developer.apple.com/forums/thread/708372).
+
 ## Known issues in previous SDK versions
 
 ### All versions prior to v9.1
