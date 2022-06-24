@@ -1,6 +1,16 @@
 ## Known issues in the latest SDK version
 
-There are no known issues in the latest SDK version
+### Xcode 14.0 beta
+
+There is currently an issue with Xcode 14.0 (currently in beta), where apps which include the iProov SDK will fail to build with the following error:
+
+> Failed to build module 'iProov'; this SDK is not supported by the compiler (the SDK is built with 'Apple Swift version 5.5 (swiftlang-1300.0.31.1 clang-1300.0.29.1)', while this compiler is 'Apple Swift version 5.7 (swiftlang-5.7.0.113.202 clang-1400.0.16.2)'). Please select a toolchain which matches the SDK.
+
+You may also receive other build errors, such as:
+
+> iProov.framework/Modules/iProov.swiftmodule/arm64-apple-ios.swiftinterface:26:39: Redundant conformance of 'CGRect' to protocol 'CustomDebugStringConvertible'
+
+This appears to be a bug impacting module stability in Xcode 14.0 and has been reported to Apple. Unfortunately, we are not aware of any workarounds to this issue, and are awaiting further information, or a fix from Apple. At the time of writing, both beta 1 and beta 2 of Xcode 14.0 are impacted.
 
 ## Known issues in previous SDK versions
 
