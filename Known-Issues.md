@@ -1,6 +1,6 @@
 ## Known issues in the latest SDK version
 
-### Xcode 14.0 beta
+### Build errors in Xcode 14.0 beta
 
 There is currently an issue with Xcode 14.0 (currently in beta), where apps which include the iProov SDK will fail to build with the following error:
 
