@@ -1,6 +1,25 @@
 ## Upgrading to v9.5
 
-There are no code changes required to upgrade to v9.5.
+### UI changes
+
+#### Colors
+
+Some of the default colors have been tweaked in order to meet the color contrast requirements of WCAG 2.1 AA.
+
+If you wish to revert to the old default colors, you can implement the following:
+
+```
+options.ui.genuinePresenceAssurance.notReadyOvalStrokeColor = UIColor(red: 245.0 / 255.0, green: 166.0 / 255.0, blue: 35.0 / 255.0, alpha: 1.0)
+options.ui.genuinePresenceAssurance.readyOvalStrokeColor = UIColor(red: 1.0 / 255.0, green: 191.0 / 255.0, blue: 70.0 / 255.0, alpha: 1.0)
+```
+
+However, please note that these colors are *not* WCAG 2.1 AA compliant.
+
+#### Default title
+
+In previous SDK versions, setting `options.ui.title` to `nil` (the default) would result in an auto-generated title message of the format `(Enrol|Verify) to {SP name} as {username}`.
+
+In SDK v9.5, when `options.ui.title` is set to `nil`, no title is displayed.
 
 ## Upgrading to v9.4
 
