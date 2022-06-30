@@ -13,7 +13,7 @@ options.ui.genuinePresenceAssurance.notReadyOvalStrokeColor = UIColor(red: 245.0
 options.ui.genuinePresenceAssurance.readyOvalStrokeColor = UIColor(red: 1.0 / 255.0, green: 191.0 / 255.0, blue: 70.0 / 255.0, alpha: 1.0)
 ```
 
-However, please note that these colors are *not* WCAG 2.1 AA compliant.
+However, please note that these colors are **not** WCAG 2.1 AA compliant.
 
 #### Default title
 
