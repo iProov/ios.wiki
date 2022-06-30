@@ -1,3 +1,7 @@
+## Upgrading to v9.5
+
+There are no code changes required to upgrade to v9.5.
+
 ## Upgrading to v9.4
 
 ### New UI customization options
