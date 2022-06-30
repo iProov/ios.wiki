@@ -15,11 +15,24 @@ options.ui.genuinePresenceAssurance.readyOvalStrokeColor = UIColor(red: 1.0 / 25
 
 However, please note that these colors are **not** WCAG 2.1 AA compliant.
 
-#### Default title
+#### New default behavior for `options.ui.title`
 
 In previous SDK versions, setting `options.ui.title` to `nil` (the default) would result in an auto-generated title message of the format `(Enrol|Verify) to {SP name} as {username}`.
 
 In SDK v9.5, when `options.ui.title` is set to `nil`, no title is displayed.
+
+### Localizable strings changes
+
+With the addition of WCAG 2.1 AA compliance and improved VoiceOver prompts for users with screen readers enabled, the following strings have been **added** to the SDK and require localization:
+
+- `IProov_AlignFaceVoiceOverPrompt` - "Hold the device in front of your face and look at the screen"
+- `IProov_CloseButtonAccessibilityLabel` - "Close"
+
+With the removal of the auto-generated title message, the following strings have been **removed** from the SDK, and no longer require localization:
+
+- `IProov_Authenticate`
+- `IProov_Error`
+- `IProov_MessageFormatWithUsername`
 
 ## Upgrading to v9.4
 
