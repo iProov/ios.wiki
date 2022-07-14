@@ -10,7 +10,7 @@ You may also receive other build errors, such as:
 
 > iProov.framework/Modules/iProov.swiftmodule/arm64-apple-ios.swiftinterface:26:39: Redundant conformance of 'CGRect' to protocol 'CustomDebugStringConvertible'
 
-This appears to be a bug impacting module stability in Xcode 14.0 and has been reported to Apple. Unfortunately, we are not aware of any workarounds to this issue, and are awaiting further information, or a fix from Apple. At the time of writing, both beta 1 and beta 2 of Xcode 14.0 are impacted.
+This appears to be a bug impacting module stability in Xcode 14.0 and has been reported to Apple. Unfortunately, we are not aware of any workarounds to this issue, and are awaiting further information, or a fix from Apple. At the time of writing, beta 1, 2 and 3 of Xcode 14.0 are all impacted.
 
 You can track public progress on this issue on the Apple Developer Forums, [here](https://developer.apple.com/forums/thread/708372).
 
