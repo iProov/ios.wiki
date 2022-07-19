@@ -140,9 +140,7 @@ Carthage users and our Xamarin bindings continue to rely on the legacy fat frame
 
 ## Does iProov have plans to support Swift Package Manager?
 
-We would love to support Swift Package Manager, and whilst the latest version of SPM does now (at last!) support binary targets, there are still major obstacles to be overcome in terms of dynamically linking binary targets to their dependencies. We are still working on a solution... watch this space!
-
-In the meantime we recommend Cococapods for the simplest installation.
+Yes. As of SDK v9.4.0 we now support Swift Package Manager. Consult [the relevant section in the README](https://github.com/iProov/ios#swift-package-manager) for more details.
 
 ## Whilst developing, can I use iProov from the iOS Simulator?
 
