@@ -1,6 +1,10 @@
 ## Known issues in the latest SDK version
 
-There are no known issues in the latest SDK version.
+### Swift Package Manager gets stuck on "Fetching..." for a prolonged period of time
+
+Due to the large size of our repository, SPM users may experience a delay when adding iProov to their Xcode project for the first time. The total amount of data that needs to download is approximately 860 MB, which can result in a noticeable delay especially for those on slower internet connections.
+
+We are aware of this issue and are working on a fix to improve first-install time.
 
 ## Known issues in previous SDK versions
 
