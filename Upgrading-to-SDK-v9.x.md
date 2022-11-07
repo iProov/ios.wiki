@@ -1,4 +1,4 @@
-### ⚠️ Note that this document relates to deprecated or obsolete SDK versions. For upgrading to the latest SDK version, consult the main [Upgrade Guide](https://github.com/iProov/ios/wiki/Upgrade-Guide).
+### ⚠️ This document relates to deprecated or obsolete SDK versions. For upgrading to the latest SDK version, consult the main [Upgrade Guide](https://github.com/iProov/ios/wiki/Upgrade-Guide).
 
 ***
 
