@@ -1,5 +1,7 @@
 ### ⚠️ This document relates to deprecated or obsolete SDK versions. For details regarding upgrading to the latest SDK version, consult the main [Upgrade Guide](https://github.com/iProov/ios/wiki/Upgrade-Guide).
 
+***
+
 ## Upgrading to v8.4
 
 There are no code changes required to upgrade to v8.3.
