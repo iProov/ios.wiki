@@ -197,3 +197,12 @@ The following strings have been **removed**:
 ### Native Bridge
 
 If you are using the iOS Biometrics SDK in conjunction with the Web Biometrics SDK via Native Bridge, you are recommended to upgrade to Web SDK v4.0+ as the Native Bridge protocol has been updated.
+
+## Upgrading to earlier SDK versions
+
+For details on upgrading to earlier SDK versions, consult the following:
+
+- [Upgrading to SDK v9.x](https://github.com/iProov/ios/wiki/Upgrading-to-SDK-v9.x)
+- [Upgrading to SDK v8.x](https://github.com/iProov/ios/wiki/Upgrading-to-SDK-v8.x)
+- [Upgrading to SDK v7.x](https://github.com/iProov/ios/wiki/Upgrading-to-SDK-v7.x)
+- [Upgrading to SDK v6.x](https://github.com/iProov/ios/wiki/Upgrading-to-SDK-v6.x)
