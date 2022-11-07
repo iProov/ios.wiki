@@ -1,10 +1,12 @@
-## Known issues in the latest SDK version
+## Known issues in the latest SDK version (v10.0.0-beta)
 
-### Swift Package Manager gets stuck on "Fetching..." for a prolonged period of time
+### MOB-1061: Face fails to be detected after multiple sessions when using Liveness Assurance on iOS 16
 
-Due to the large size of our repository, SPM users may experience a delay when adding iProov to their Xcode project for the first time. The total amount of data that needs to download is approximately 860 MB, which can result in a noticeable delay especially for those on slower internet connections.
+We are investigating an issue where after multiple LA sessions in a single app execution, the SDK will fail to find a face until the app next restarts, which makes LA unusable. This issue only seems to affect iOS 16 and only appear to take effect after 10-15 LA transactions in a single app launch.
 
-We are aware of this issue and are working on a fix to improve first-install time.
+### MOB-1062: Face color tinting randomly causes biometric failure
+
+We are investigating an issue where the user's face is color-tinted with a red, blue or yellow hue which negatively impacts their ability to pass biometric tests. This seems to be a very rare issue and we have not yet found specific reproducibility criteria.
 
 ## Known issues in previous SDK versions
 
