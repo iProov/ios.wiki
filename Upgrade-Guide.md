@@ -8,7 +8,7 @@ SDK v10 drops support for iOS 10 and now only supports iOS 11+.
 
 If you are using Cocoapods, the `post_install` workaround for Cocoapods needs to be updated. You will need to replace the reference to `'Socket.IO-Client-Swift'` with `'SwiftProtobuf'` and then run `pod install`.
 
-### Carthage
+### Carthage
 
 If you are using Carthage, you should [update your Cartfile as specified in the README](https://github.com/iProov/ios#carthage) and then run `carthage update` with the appropriate workarounds and arguments.
 
