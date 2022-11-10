@@ -165,12 +165,15 @@ The following strings have been **added**:
 | `IProov_FailureTooMuchMovement` | Keep still |
 | `IProov_FailureUnknown` | Try again |
 | `IProov_FailureUserTimeout` | Try again |
+| `IProov_AccessibilityLabelSecuredByIproov` | Secured by iProov |
 
 The following strings have been **renamed**:
 
 | v9 | v10 |
 |---|---|
-| `IProov_AlignFaceVoiceOverPrompt` | `IProov_PromptAlignFaceAccessibility` |
+| `IProov_AlignFaceVoiceOverPrompt` | `IProov_AccessibilityPromptAlignFace` |
+| `IProov_CloseButtonAccessibilityLabel` | `IProov_AccessibilityLabelCloseButton` |
+| `IProov_PromptScanning` | `IProov_AccessibilityPromptScanning`
 | `IProov_ErrorCameraPermissionDeniedMessageIos` | `IProov_ErrorCameraPermissionDeniedMessage` |
 
 
