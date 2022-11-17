@@ -1,4 +1,4 @@
-## Upgrading to v10-beta
+## Upgrading to v10
 
 ### Deployment Target
 
@@ -165,7 +165,7 @@ The following strings have been **added**:
 | `IProov_FailureTooMuchMovement` | Keep still |
 | `IProov_FailureUnknown` | Try again |
 | `IProov_FailureUserTimeout` | Try again |
-| `IProov_AccessibilityLabelSecuredByIproov` | Secured by iProov |
+| `IProov_AccessibilityLabelSecuredByIProov` | Secured by iProov |
 
 The following strings have been **renamed**:
 
