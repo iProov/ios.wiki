@@ -1,12 +1,12 @@
-## Known issues in the latest SDK version (v10.0.0-beta)
+## Known issues in the latest SDK version (v10.0.0)
 
-### MOB-1061: Face fails to be detected after multiple sessions when using Liveness Assurance on iOS 16
+### MOB-1104: Filter initializers are not public
 
-We are investigating an issue where after multiple LA sessions in a single app execution, the SDK will fail to find a face until the app next restarts, which makes LA unusable. This issue only seems to affect iOS 16 and only appear to take effect after 10-15 LA transactions in a single app launch.
+This will be fixed in the next release.
 
-### MOB-1062: Face color tinting randomly causes biometric failure
+### MOB-759: Crashes on iPad when rotating
 
-We are investigating an issue where the user's face is color-tinted with a red, blue or yellow hue which negatively impacts their ability to pass biometric tests. This seems to be a very rare issue and we have not yet found specific reproducibility criteria.
+iPad multitasking & rotation support will be improved in the next release. Please note that the SDK will continue to only support portrait orientations, and multitasking must be disabled in iPad apps.
 
 ## Known issues in previous SDK versions
 
