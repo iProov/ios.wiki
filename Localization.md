@@ -19,7 +19,7 @@ If you wish to offer the SDK in a language other than English or customize any o
 
 For reference, you can find the English language strings file here: [`Localizable.strings`](https://github.com/iProov/ios/blob/master/resources/Localizable.strings).
 
-> **Note:** Each iProov string is prefixed with `"IProov_"` to avoid collisions with any existing strings in your app.
+> **Note**: Each iProov string is prefixed with `"IProov_"` to avoid collisions with any existing strings in your app.
 
 ## Redistributing iProov with localizations
 
