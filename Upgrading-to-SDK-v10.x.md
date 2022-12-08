@@ -1,3 +1,15 @@
+## Upgrading to v10.1
+
+### New Strings
+
+SDK v10.1 introduces the following new strings to the app, which are used for the new rotation/multitasking overlay on iPad:
+
+| Name | Default text (English) |
+|---|---|
+| `IProov_PromptCloseMultitasking` | Close multitasking to continue |
+| `IProov_PromptRotateDeviceToPortrait` | Rotate device to portrait to continue |
+| `IProov_PromptRotateDeviceUpsideDown` | Rotate device upside-down to continue |
+
 ## Upgrading to v10
 
 ### Deployment Target
