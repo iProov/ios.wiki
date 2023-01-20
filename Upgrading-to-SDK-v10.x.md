@@ -48,10 +48,13 @@ The following table maps all SDK v9 options to their v10 equivalents:
 | `ui.headerTextColor` | `titleTextColor` |
 | `ui.promptTextColor` | `promptTextColor` |
 | `ui.footerTextColor` | Removed |
+| `ui.closeButtonTintColor` | `closeButtonTintColor` |
 | `ui.closeButtonImage` | `closeButtonImage` |
 | `ui.logoImage` | `logoImage` |
 | `ui.floatingPromptEnabled` | Removed |
 | `ui.floatingPromptRoundedCorners` | `promptRoundedCorners` |
+| `ui.title` | `title` |
+| `ui.font` | `font` |
 | `ui.genuinePresenceAssurance.readyOverlayStrokeColor` | `genuinePresenceAssurance.readyOvalStrokeColor` |
 | `ui.genuinePresenceAssurance.notReadyOverlayStrokeColor` | `genuinePresenceAssurance.notReadyOvalColor` |
 | `ui.genuinePresenceAssurance.autoStartDisabled` | Removed |
