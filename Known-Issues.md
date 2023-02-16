@@ -1,13 +1,3 @@
-## Known issues in the latest SDK version (v10.0.0)
-
-### MOB-759: Crashes on iPad when rotating
-
-iPad multitasking & rotation support will be improved in the next release. Please note that the SDK will continue to only support portrait orientations, and multitasking must be disabled in iPad apps.
-
-### MOB-1104: Filter initializers are not public
-
-This will be fixed in the next release.
-
 ## Known issues in previous SDK versions
 
 ### Incompatibility with Xcode 14.0 beta prior to v9.5.1
