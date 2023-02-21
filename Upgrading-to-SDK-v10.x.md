@@ -1,3 +1,15 @@
+## Upgrading to v10.1.2
+
+You no longer need to refer to SwiftProtobuf if you are using Cocoapods or Carthage to install iProov.
+
+### Cocoapods
+
+If you are using Cocoapods, you should [update your Podfile as specified in the README](https://github.com/iProov/ios#cocoapods) as the `post_install` workaround for Cocoapods needs to be updated. You will need to remove the reference to `'SwiftProtobuf'` and then run `pod install`.
+
+### Carthage
+
+If you are using Carthage, you should [update your Cartfile as specified in the README](https://github.com/iProov/ios#carthage) and then run `carthage update` with the appropriate workarounds and arguments.
+
 ## Upgrading to v10.1
 
 ### New Strings
