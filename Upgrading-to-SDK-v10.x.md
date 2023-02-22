@@ -100,15 +100,15 @@ In prior SDK versions, the permitted `filter` options were `.shaded` (default), 
 These filter options still exist, but are now grouped under a `LineDrawingFilter` class, and are set via the `style` property. For example:
 
 ```swift
-options.filter = LineDrawingFilter(style: .vibrant,
-                                   foregroundColor: .black, // previously lineColor
-                                   backgroundColor: .white)
+options.filter = Options.LineDrawingFilter(style: .vibrant,
+                                           foregroundColor: .black, // previously lineColor
+                                           backgroundColor: .white)
 ```
 
 SDK v10 also introduces a new `NaturalFilter` which is available in both `.clear` and `.blur` styles:
 
 ```swift
-options.filter = NaturalFilter(style: .clear)
+options.filter = Options.NaturalFilter(style: .clear)
 ```
 
 > **Note**: `NaturalFilter` is only available for Liveness Assurance claims. Attempting to use `NaturalFilter` with Genuine Presence Assurance claims will result in an error.
