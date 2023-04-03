@@ -1,5 +1,9 @@
 ## Known issues in previous SDK versions
 
+### New pinned certificate patches
+
+Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patch) about updating for use past Dec 2023
+
 ### Incompatibility with Xcode 14.0 beta prior to v9.5.1
 
 Using iProov SDK versions prior to v9.5.1 in Xcode 14.0 beta will result in the following error:
