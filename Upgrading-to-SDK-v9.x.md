@@ -2,6 +2,15 @@
 
 ***
 
+## Upgrading to v9.5.2
+
+If you are using Carthage to install iProov, you need to update your cartfile to include the following:
+
+```
+binary "https://raw.githubusercontent.com/iProov/ios/9.5.2/carthage/IProov.json" == 9.5.2
+github "socketio/socket.io-client-swift" == 16.0.1
+```
+
 ## Upgrading to v9.5
 
 ### UI changes
