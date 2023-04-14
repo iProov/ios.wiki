@@ -1,3 +1,19 @@
+## Upgrading to v10.3.0
+
+There are no code changes required to upgrade to v10.3.0.
+
+New options can be set in the following way:
+
+```
+let options = Options()
+options.disableExteriorEffects = true
+options.headerBackgroundColor = .yellow
+```
+
+## Upgrading to v10.1.3
+
+There are no code changes required to upgrade to v10.1.3.
+
 ## Upgrading to v10.1.2
 
 You no longer need to refer to SwiftProtobuf if you are using Cocoapods or Carthage to install iProov.
