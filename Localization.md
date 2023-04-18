@@ -3,7 +3,7 @@
 The SDK ships with support for the following languages:
 
 - English - `en`
-- Dutch - `de`
+- Dutch - `nl`
 - French - `fr`
 - German - `de`
 - Italian - `it`
