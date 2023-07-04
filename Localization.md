@@ -10,7 +10,7 @@ The SDK ships with support for the following languages:
 - Portuguese - `pt`
 - Portuguese (Brazil) - `pt-BR`
 - Spanish - `es`
-- Spanish (Columbia) - `es-CO`
+- Spanish (Colombia) - `es-CO`
 - Welsh - `cy-GB`
 
 ## Custom localizations
