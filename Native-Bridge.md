@@ -49,8 +49,14 @@ No further work is required.
 #### Implementation (app)
 	
 1. Use `import iProov` to import the iProov iOS SDK in the file where your `WKWebView` is declared.
+
+2. Make sure your `WKWebviewConfiguration` contains the following settings: 
+```swift
+config.requiresUserActionForMediaPlayback = false
+config.allowsInlineMediaPlayback = true
+```
 	
-2. As early as possible in the lifecycle of your `WKWebView` (e.g. in your view controller's `viewDidLoad` method), call `webView.installIProovNativeBridge()`.
+3. As early as possible in the lifecycle of your `WKWebView` (e.g. in your view controller's `viewDidLoad` method), call `webView.installIProovNativeBridge()`.
 
 ---
 
