@@ -1,5 +1,9 @@
 ## Known issues in previous SDK versions
 
+### Face detector unable to find face after multiple hours
+
+A very intermittent issue has been found around the face detector not being able to detect a face for Genuine Presence Assurance after multiple hours/days. The error received indicates it occurs within Apple's face detection library, for which we have currently logged an issue with Apple and are awaiting feedback.
+
 ### New pinned certificate patches
 
 Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patch) about updating for use past Dec 2023
