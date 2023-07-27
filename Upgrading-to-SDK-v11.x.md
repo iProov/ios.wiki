@@ -1,3 +1,7 @@
+### Deployment Target
+
+SDK v11 drops support for iOS 11 and now only supports iOS 12+.
+
 ### Certificates option
 
 Certificates are now passed as a `String` array instead `Data` array. It contains the certificate's Subject Public Key Info as SHA-256 hash. Please see the [readme](https://github.com/iProov/ios#certificate-pinning) on instructions for how to configure this.
