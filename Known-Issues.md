@@ -1,5 +1,21 @@
 ## Known issues in previous SDK versions
 
+### Starscream related errors following a `pod update` in Cocoapods
+
+We are aware of an issue with one of our dependencies, Starscream.
+
+Starscream has recently published a patch release containing breaking changes.
+This results in errors following a pod-update on Cocoapods, as current versions of iProov SDK will not be able to consume the latest Starscream patch.
+
+[We have contacted Starscream](https://github.com/daltoniam/Starscream/issues/979) asking if they intend to revert the breaking changes as recommended by Semantic Versioning [here](https://semver.org/#what-do-i-do-if-i-accidentally-release-a-backward-incompatible-change-as-a-minor-version) and [here](https://semver.org/#what-if-i-inadvertently-alter-the-public-api-in-a-way-that-is-not-compliant-with-the-version-number-change-ie-the-code-incorrectly-introduces-a-major-breaking-change-in-a-patch-release).
+This is so we can safely plan long term mitigations with the smallest impact for anyone consuming the iProov SDK.
+
+In the meantime, if you or your customers are experiencing this issue, the following options are available:
+
+* Upgrade to iProov SDK 10.3.1 which locks Starscream to 4.0.4, the last version before breaking changes. 
+* It is also possible for the end user to avoid the auto upgrade of the Starscream pod by adding the following line to their Podfile
+`pod 'Starscream', '4.0.4'`. This option does not require an update to the iProov SDK.
+
 ### Face detector unable to find face after multiple hours
 
 A very intermittent issue has been found around the face detector not being able to detect a face for Genuine Presence Assurance after multiple hours/days. The error received indicates it occurs within Apple's face detection library, for which we have currently logged an issue with Apple and are awaiting feedback.
