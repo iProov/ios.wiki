@@ -9,20 +9,20 @@ You can then launch the SDK as follows:
 ```objc
 #import <iProov/iProov-Swift.h>
 
-[IProov launchWithStreamingURL:@"https://eu.rp.secure.iproov.me"
+[IProov launchWithStreamingURL: [NSURL URLWithString: @"https://eu.rp.secure.iproov.me"]
                          token:@"{{ your token here }}"
-                       options:[Options new]
+                       options:[IPOptions new]
                     connecting:^{
                         // ...
                     } connected:^{
                         // ...
                     } processing:^(double progress, NSString * _Nonnull message) {
                         // ...
-                    } success:^(NSString * _Nonnull token) {
+                    } success:^(IPSuccessResult * _Nonnull token) {
                         // ...
-                    } cancelled:^{
+                    } canceled:^(enum IPCanceler canceler){
                         // ...
-                    } failure:^(NSString * _Nonnull reason, NSString * _Nonnull feedbackCode) {
+                    } failure:^(IPFailureResult * _Nonnull reason) {
                         // ...
                     } error:^(NSError * _Nonnull error) {
                         // ...
