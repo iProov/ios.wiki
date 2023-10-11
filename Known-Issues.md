@@ -1,5 +1,9 @@
 ## Known issues in previous SDK versions
 
+### Starscream related crash on Xcode 15 when using iProov SDK v10.x.x
+
+Starscream [causes a crash](https://github.com/daltoniam/Starscream/issues/983) with iProov SDK v10.x.x when run on Xcode 15. You can use Xcode 14.x.x with no problem. If you want to use Xcode 15, please upgrade to iProov SDK v11.x.x.
+
 ### Starscream related errors following a `pod update` in Cocoapods
 
 We are aware of an issue with one of our dependencies, Starscream.
