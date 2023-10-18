@@ -9,7 +9,7 @@ You can then launch the SDK as follows:
 ```objc
 #import <iProov/iProov-Swift.h>
 
-[IProov launchWithStreamingURL: [NSURL URLWithString: @"https://eu.rp.secure.iproov.me"]
+[IProov launchWithStreamingURL: [NSURL URLWithString: @"wss://eu.rp.secure.iproov.me/ws"]
                          token:@"{{ your token here }}"
                        options:[IPOptions new]
                     connecting:^{
