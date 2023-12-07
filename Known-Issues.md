@@ -1,5 +1,14 @@
 ## Known issues in previous SDK versions
 
+### Network error on some devices using iProov SDK v11.0.1 after upgrading to iOS 17.1.x
+
+We have identified an issue in iProov iOS SDK 11.0.1 affecting a subset of devices on iOS 17.1.x following Apple’s recent iOS upgrades.
+At the end of a GPA and LA scan the SDK throws a Socket timeout error. 
+The issue appears to only affect iPhone 11 Pro devices and below on iOS 17.1.x.
+A 11.0.2 patch remediating the issue is available here and we recommend to upgrade.
+We have not observed abnormal behaviour prior to 11.0.1, all previous versions including 11.0.0 appear unaffected.
+
+
 ### Starscream related crash on Xcode 15 when using iProov SDK v10.x.x
 
 Starscream [causes a crash](https://github.com/daltoniam/Starscream/issues/983) with iProov SDK v10.x.x when run on Xcode 15. You can use Xcode 14.x.x with no problem. If you want to use Xcode 15, please upgrade to iProov SDK v11.x.x.
