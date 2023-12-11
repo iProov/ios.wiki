@@ -38,7 +38,7 @@ A very intermittent issue has been found around the face detector not being able
 
 ### New pinned certificate patches
 
-Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patch) about updating for use past Dec 2023
+Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patches) about updating for use past Dec 2023
 
 ### Incompatibility with Xcode 14.0 beta prior to v9.5.1
 
