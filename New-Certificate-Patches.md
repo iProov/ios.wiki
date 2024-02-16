@@ -1,10 +1,10 @@
-# Certificate Pinning Updates to the iProov iOS Biometric SDK
+# Certificate Pinning Updates to the iProov iOS Biometric SDK - Feb 2024
 
 If you are using iProov directly or indirectly in your app or library then you can immediately update to a newer patch version laid out below.
 
 ## Why do I need to?
 
-If your connection does not use a reverse proxy then our default pinned certificates become invalid on 9th Dec 2023.
+If your connection does not use a reverse proxy then our default pinned certificates become invalid on 28th Dec 2024.
 
 All apps will no longer be able to use iProov without this update.
 
@@ -22,9 +22,5 @@ Then you can pick the next highest version listed below and add the one line men
 
 ## Patches available
 
-- 9.5.2
-- 10.1.3
-
-### Carthage installation
-
-Please see the [Upgrade Guide](https://github.com/iProov/ios/wiki/Upgrading-to-SDK-v9.x#upgrading-to-v952) if you want to install v9.5.2 using Carthage.
+- 11.0.3
+- 10.3.3
