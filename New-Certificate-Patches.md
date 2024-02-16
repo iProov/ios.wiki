@@ -10,7 +10,7 @@ All apps will no longer be able to use iProov without this update.
 
 Don't worry, even if you are using a reverse proxy or don't know, this update will not affect that, so you can add the version safely either way.
 
-The patch versions below simply have a new certificate added to our default certificates, which extends your uninterrupted service until 2027.
+The patch versions below simply adds new certificates to our default certificates.
 
 ## How do I update?
 
@@ -27,6 +27,8 @@ Then you can pick the next highest version listed below and add the one line men
 
 For 11.0.3 - this is the latest release so just integrate it the normal way as described in the readme.
 
-**IMPORTANT** For 10.3.3 - if you are using Carthage you will need to use the following line in your cartfile
+**IMPORTANT** 
+
+For 10.3.3 - if you are using Carthage you will need to use the following line in your cartfile
 
 `binary "https://raw.githubusercontent.com/iProov/ios/10.3.3/carthage/IProov.json" == 10.3.3`
