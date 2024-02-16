@@ -24,3 +24,9 @@ Then you can pick the next highest version listed below and add the one line men
 
 - 11.0.3
 - 10.3.3
+
+For 11.0.3 - this is the latest release so just integrate it the normal way as described in the readme.
+
+**IMPORTANT** For 10.3.3 - if you are using Carthage you will need to use the following line in your cartfile
+
+`binary "https://raw.githubusercontent.com/iProov/ios/10.3.3/carthage/IProov.json" == 10.3.3`
