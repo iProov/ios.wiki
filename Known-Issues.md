@@ -11,10 +11,14 @@ A [11.0.2 patch](https://github.com/iProov/ios/releases/tag/11.0.2) remediating 
 
 We have not observed abnormal behaviour prior to 11.0.1, all previous versions including 11.0.0 appear unaffected.
 
+***
 
 ### Starscream related crash on Xcode 15 when using iProov SDK v10.x.x
 
 Starscream [causes a crash](https://github.com/daltoniam/Starscream/issues/983) with iProov SDK v10.x.x when run on Xcode 15. You can use Xcode 14.x.x with no problem. If you want to use Xcode 15, please upgrade to iProov SDK v11.x.x.
+
+
+***
 
 ### Starscream related errors following a `pod update` in Cocoapods
 
@@ -32,13 +36,19 @@ In the meantime, if you or your customers are experiencing this issue, the follo
 * It is also possible for the end user to avoid the auto upgrade of the Starscream pod by adding the following line to their Podfile
 `pod 'Starscream', '4.0.4'`. This option does not require an update to the iProov SDK.
 
+***
+
 ### Face detector unable to find face after multiple hours
 
 A very intermittent issue has been found around the face detector not being able to detect a face for Genuine Presence Assurance after multiple hours/days. The error received indicates it occurs within Apple's face detection library, for which we have currently logged an issue with Apple and are awaiting feedback.
 
+***
+
 ### New pinned certificate patches
 
-Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patches) about updating for use past Dec 2023
+Please look at [this page](https://github.com/iProov/ios/wiki/New-Certificate-Patches) about updating for use past Dec 2024
+
+***
 
 ### Incompatibility with Xcode 14.0 beta prior to v9.5.1
 
@@ -55,6 +65,9 @@ To resolve this issue, use iProov SDK v9.5.1 or newer.
 ### All versions prior to v9.1
 
 Users of Xcode 13 must follow the [Guidance for users of Xcode 13](https://github.com/iProov/ios/wiki/Guidance-for-users-of-Xcode-13).
+
+
+***
 
 ### v9.0.0
 
