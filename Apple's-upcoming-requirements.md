@@ -1,6 +1,7 @@
 ## Important Changes to Apple App Store Submissions
 
 Starting April 29th, 2024, Apple requires that all Apps must be built using Xcode 15 and the iOS 17 SDK. 
+iProov recommends that all customers upgrade to Xcode 15 if they haven't already done so, iProov will soon drop support for Xcode 14 in the upcoming releases of the Biometric SDK.
 
 See Apple's official details [here](https://developer.apple.com/news/upcoming-requirements/?id=04292024a).
 
