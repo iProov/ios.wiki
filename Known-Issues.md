@@ -1,3 +1,7 @@
+## Known issues in v12.0.0
+
+Due to obfuscation there's an error you may receive from iProov with `iProov.CqlF.Errors` in the description. Don't be alarmed by this, `CqlF` is just the result of obfuscation. This will not be obfuscated in future releases.
+
 ## Known issues in previous SDK versions
 
 ### Network error on some devices using iProov SDK v11.0.1 after upgrading to iOS 17.1.x
