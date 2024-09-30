@@ -1,3 +1,19 @@
+## Upgrading to v12.1.0
+
+This version adds a new `IProovError` case called `consentRequired` which can be used in your callback like so:
+
+```
+case let .error(error):
+    switch error {
+    case .consentRequired:
+        // act on consentRequired error
+    default:
+        // handle default case as desired
+    }
+```
+
+## Upgrading to v12.0.0
+
 ### Deployment Target
 
 SDK v12 drops support for iOS 12 and now only supports iOS 13+.
