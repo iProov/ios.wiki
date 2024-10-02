@@ -1,3 +1,7 @@
+## What is ConsentRequiredException?
+
+This new error is not for general use cases but only for iProov internal use. Integrators will never see it on their SPs.
+
 ## How can I translate the SDK/customize the strings?
 
 Please consult our dedicated [Localization Guide](https://github.com/iProov/ios/wiki/Localization).
