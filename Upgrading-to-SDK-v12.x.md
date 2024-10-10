@@ -1,6 +1,15 @@
+## Upgrading to v12.2.0
+
+This version adds a new option called `controlYPosition` which can be applied as follows:
+
+```
+let options = Options()
+options.genuinePresenceAssurance.controlYPosition = true
+```
+
 ## Upgrading to v12.1.0
 
-This version adds a new `IProovError` case called `consentRequired` which can be used in your callback like so:
+This version adds a new `IProovError` case called `consentRequired` which can be used in your callback as follows:
 
 ```
 case let .error(error):
