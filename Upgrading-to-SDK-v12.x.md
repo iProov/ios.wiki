@@ -1,3 +1,7 @@
+## Upgrading to v12.3.0
+
+There are no code changes required to upgrade to v12.3.0
+
 ## Upgrading to v12.2.0
 
 This version adds a new option called `controlYPosition` which can be applied as follows:
