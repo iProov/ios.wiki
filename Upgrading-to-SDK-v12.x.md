@@ -1,3 +1,9 @@
+## Upgrading to v12.3.1
+
+This version adds a new option which can be applied as follows:
+
+`options.genuinePresenceAssurance.scanningPrompts = true`
+
 ## Upgrading to v12.3.0
 
 There are no code changes required to upgrade to v12.3.0
