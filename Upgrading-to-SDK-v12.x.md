@@ -1,3 +1,7 @@
+## Upgrading to v12.4.1
+
+There are no code changes required to upgrade to v12.4.1
+
 ## Upgrading to v12.3.1
 
 This version adds a new option which can be applied as follows:
