@@ -1,3 +1,12 @@
+## Upgrading to v12.5.0
+
+This version adds a new option called `controlXPosition` which can be applied as follows:
+
+```
+let options = Options()
+options.genuinePresenceAssurance.controlXPosition = true
+```
+
 ## Upgrading to v12.4.1
 
 There are no code changes required to upgrade to v12.4.1
