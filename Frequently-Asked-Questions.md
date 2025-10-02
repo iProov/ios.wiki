@@ -8,9 +8,9 @@ Please consult our dedicated [Localization Guide](https://github.com/iProov/ios/
 
 ## What is the size impact of the iOS SDK?
 
-The size impact on the downloadable (compressed) size of your app by adding the iProov iOS Biometrics SDK is approximately 1.77MB.
+The size impact on the downloadable (compressed) size of your app by adding the iProov iOS Biometrics SDK is approximately 1.5MB.
 
-_These calculations were performed in October 2024 using Xcode 15.3 with iProov Biometrics SDK 12.2.0._
+_These calculations were performed in October 2025 using Xcode 16.4 with iProov Biometrics SDK 12.5.0._
 
 ## What is module stability?
 
