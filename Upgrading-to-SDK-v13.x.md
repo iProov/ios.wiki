@@ -1,6 +1,6 @@
 There have been a number of breaking changes in this 13.0.0 release. Please read through this section to understand those changes and refer to the revised README.md.
 
-### Changes to certificates option. 
+### Changes to certificates option
 
 If you want pinning to be performed, a certificate must be provided to the certificates option. 
 		
