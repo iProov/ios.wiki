@@ -9,7 +9,7 @@ If you wish to use this option, or are reverse proxying, please reach out to you
 ### Changes to Failures
 
 Multiple new reasons have been added that can be returned by the SDK. 
-The structure of the `FailureReason` object has been changed to now return more than one reason. 
+The structure of the `FailureResult` object has been changed to now return more than one reason. 
 
 
 ```
