@@ -1,8 +1,5 @@
 ## Important Changes to Apple App Store Submissions
 
-SDK minimum requirements
-Since April 28, 2026
-
 Starting April 28th, 2026, Apple requires that all Apps uploaded to App Store Connect must be built with [Xcode 26](https://apps.apple.com/us/app/xcode/id497799835?mt=12) or later using an SDK for [iOS 26](https://developer.apple.com/ios/) or [iPadOS 26](https://developer.apple.com/ipados/). 
 iProov recommends that all customers upgrade to Xcode 26 if they haven't already done so, iProov has dropped support for Xcode 26
 
