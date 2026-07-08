@@ -1,9 +1,12 @@
 ## Important Changes to Apple App Store Submissions
 
-Starting April 29th, 2024, Apple requires that all Apps must be built using Xcode 15 and the iOS 17 SDK. 
-iProov recommends that all customers upgrade to Xcode 15 if they haven't already done so, iProov will soon drop support for Xcode 14 in the upcoming releases of the Biometric SDK.
+SDK minimum requirements
+Since April 28, 2026
 
-See Apple's official details [here](https://developer.apple.com/news/upcoming-requirements/?id=04292024a).
+Starting April 28th, 2026, Apple requires that all Apps uploaded to App Store Connect must be built with [Xcode 26](https://apps.apple.com/us/app/xcode/id497799835?mt=12) or later using an SDK for [iOS 26](https://developer.apple.com/ios/) or [iPadOS 26](https://developer.apple.com/ipados/). 
+iProov recommends that all customers upgrade to Xcode 26 if they haven't already done so, iProov has dropped support for Xcode 26
+
+See Apple's official details [here](https://developer.apple.com/news/upcoming-requirements/?id=02032026a).
 
 ***
 
