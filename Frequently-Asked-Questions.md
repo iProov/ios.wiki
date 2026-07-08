@@ -32,21 +32,21 @@ With module stability, this is no longer necessary, as frameworks can be consume
 
 Yes, in SDK v7.2.0 and above.
 
-## Why does iProov require workarounds for Cocoapods/Carthage?
+## Why does iProov require workarounds for Cocoapods?
 
 To enable module stability for a specific framework, one must enable the "Build Libraries for Distribution" option in Xcode at compile-time. This ensures that Xcode enables the necessary settings for module stability, including generation of the `.swiftinterface` files.
 
 Since iProov SDK v7.2.0, this option is enabled at compile-time on our build machines.
 
-However, iProov's framework dependencies (Starscream & SwiftProtobuf) are all built from source on _your_ machine, this option must be enabled when compiling your app.
+However, iProov's framework dependencies (i.e. SwiftProtobuf) are all built from source on _your_ machine, this option must be enabled when compiling your app.
 
-Unfortunately neither Cocoapods nor Carthage currently support this behaviour, therefore it must be enabled manually via workarounds.
+Unfortunately Cocoapods doesn't currently support this behaviour, therefore it must be enabled manually via workarounds.
 
-You can track the development of this feature for Cocoapods [here](https://github.com/CocoaPods/CocoaPods/issues/9148) and for Carthage [here](https://github.com/Carthage/Carthage/pull/2881).
+You can track the development of this feature for Cocoapods [here](https://github.com/CocoaPods/CocoaPods/issues/9148).
 
 ## Help! My app crashes on launch with `__abort_with_payload`
 
-If you are using Cocoapods or Carthage, check you have applied the required workarounds to ensure that iProov's dependencies are built with the correct settings for modular stability.
+If you are using Cocoapods, check you have applied the required workarounds to ensure that iProov's dependencies are built with the correct settings for modular stability.
 
 If you are managing iProov's dependencies manually (not recommended), you must ensure they were built with the "Build Libraries for Distribution" option enabled.
 
@@ -90,11 +90,6 @@ We strongly advise upgrading to the latest version of Xcode, however if that is 
 		find ${PROJECT_DIR}/Pods/iProov/iProov.xcframework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_hasMissingDesignatedInitializers '// {} +
 	fi
 	
-	# Carthage
-	if [ -d "${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework" ]; then
-	    find ${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_inheritsConvenienceInitializers '// {} +
-	    find ${PROJECT_DIR}/Carthage/Build/iOS/iProov.framework -type f -name '*.swiftinterface' -exec sed -i '' s/'@_hasMissingDesignatedInitializers '// {} +
-	fi
 	```
 
 6. You should now be able to build your app successfully.
