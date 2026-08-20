@@ -60,9 +60,9 @@ The solution for this is to ensure that "Build Libraries for Distribution" is en
 
 If you are using Cocoapods or Carthage you should make sure you have applied the module stability workarounds to your Podfile, or the `carthage build` command. See the [installation instructions](https://github.com/iProov/ios#-installation) for further details.
 
-## Can I use iProov from React Native/Xamarin/Cordova/Flutter/etc?
+## Can I use iProov from React Native/MAUI/Cordova/Flutter/etc?
 
-We currently support [Xamarin](https://github.com/iProov/xamarin), [Flutter](https://github.com/iProov/flutter) and [React Native](https://github.com/iProov/react-native). Follow the links to learn more.
+We currently support [MAUI](https://github.com/iProov/dotnet-maui), [Flutter](https://github.com/iProov/flutter) and [React Native](https://github.com/iProov/react-native). Follow the links to learn more.
 
 If you wish to express an interest in iProov being made available on other platforms, we'd love to hear from you! Please contact [support@iproov.com](mailto:support@iproov.com).
 
