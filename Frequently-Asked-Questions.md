@@ -12,26 +12,6 @@ The size impact on the downloadable (compressed) size of your app by adding the 
 
 _These calculations were performed in October 2025 using Xcode 16.4 with iProov Biometrics SDK 12.5.0._
 
-## What is module stability?
-
-[Module stability](https://swift.org/blog/abi-stability-and-more/) is a feature introduced with Swift 5.1 which means that frameworks can be consumed by any version of the Swift compiler.
-
-Prior to the introduction of module stability, the version of Xcode/Swift used to compile iProov (or any other binary framework) was version-locked to the exact version of Xcode/Swift used to consume the framework (i.e. the version that you, the developer, use to build your app).
-
-You would typically see a compiler error such as:
-
-```
-Module compiled with Swift 5.0 cannot be imported by the Swift 5.1 compiler
-```
-
-The only way to resolve this error would be for the framework vendor to provide a new version of their framework, compiled against the new compiler version.
-
-With module stability, this is no longer necessary, as frameworks can be consumed by Swift 5.1 and above, regardless of compiler version.
-
-## Does iProov support module stability?
-
-Yes, in SDK v7.2.0 and above.
-
 ## Why does iProov require workarounds for Cocoapods?
 
 To enable module stability for a specific framework, one must enable the "Build Libraries for Distribution" option in Xcode at compile-time. This ensures that Xcode enables the necessary settings for module stability, including generation of the `.swiftinterface` files.
