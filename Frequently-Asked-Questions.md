@@ -66,10 +66,6 @@ We currently support [Xamarin](https://github.com/iProov/xamarin), [Flutter](htt
 
 If you wish to express an interest in iProov being made available on other platforms, we'd love to hear from you! Please contact [support@iproov.com](mailto:support@iproov.com).
 
-## Does the iProov SDK support bitcode?
-
-Yes, the SDK has support for bitcode. However, as bitcode is deprecated in Xcode 14, support for bitcode will be removed in a future version.
-
 ## Does the iProov SDK support landscape orientation?
 
 The iProov SDK will work in landscape orientation, but the user will be prompted to rotate their iPad to portrait orientation before the scan will commence.
