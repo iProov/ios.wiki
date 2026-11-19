@@ -1,3 +1,19 @@
+## Upgrading to v14.1.0
+
+iProov iOS SDK v14.1.0 contains no breaking changes.
+
+### Localization
+
+If you provide your own localized strings, add this key. Without it, the SDK shows its own text:
+
+- `IProov_PromptCloseDevice`
+
+### Changed text for motionIssue
+
+The default text for `IProov_FailureMotionIssue` is now "Align your face in the oval and then try to keep still." If you override this key, your text is still used.
+
+## Upgrading to v14.0.0
+
 iProov iOS SDK v14.0.0 contains breaking changes. Please review the changes below and consult the [README](https://github.com/iProov/ios/blob/master/README.md) for full integration details.
 
 ### Deployment Target
