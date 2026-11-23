@@ -1,3 +1,7 @@
+## Known issue when using Xcode 27.0
+
+If you build your app with Xcode 27, use 27.1 or later. In apps built with Xcode 27.0, a scan on iPhone Duo started with the phone open shows a stretched camera preview once the phone is closed.
+
 ## Known issues in v12.0.0
 
 Due to obfuscation there's an error you may receive from iProov with `iProov.CqlF.Errors` in the description. Don't be alarmed by this, `CqlF` is just the result of obfuscation. This will not be obfuscated in future releases.
