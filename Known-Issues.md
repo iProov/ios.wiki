@@ -1,6 +1,6 @@
 ## Known issue when using Xcode 27.0
 
-If you build your app with Xcode 27, use 27.1 or later. In apps built with Xcode 27.0, a scan on iPhone Duo started with the phone open shows a stretched camera preview once the phone is closed.
+If you build your app with Xcode 27, use 27.1 or later. In apps built with Xcode 27.0, a scan on iPhone Duo starting with the phone open shows a stretched camera preview once the phone is closed.
 
 ## Known issues in v12.0.0
 
