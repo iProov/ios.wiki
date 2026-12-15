@@ -8,7 +8,7 @@
 
 **Does not affect:** Scans with the iPhone Duo closed, which use the outer front camera. Other iPhones are not affected.
 
-#### Symptom
+##### Symptom
 
 With the phone open, the SDK uses the front camera under the inner screen. Compared with the outer camera, this camera performs noticeably worse in bright light and in dim light, so scans are more likely to fail. The brightness of the inner screen also cannot be reliably controlled, which affects Dynamic Liveness because it relies on bright screen flashes.
 
@@ -16,7 +16,7 @@ Opening, closing or rotating the phone during a scan can also cause display prob
 
 With the phone closed, every scan passed in our testing, including in very low light where the inner camera failed.
 
-#### Fix
+##### Fix
 
 Update to iOS SDK 14.1.0. Whenever the iPhone Duo is open during a scan, the SDK stops capturing and shows a "Close device to continue" message, for both Express and Dynamic Liveness. VoiceOver announces the message. Once the phone is closed, the scan carries on with the outer camera. The usual time limit for a scan still applies, and imagery from the inner camera is not used in the claim.
 
@@ -24,7 +24,7 @@ iOS decides when to switch to the inner camera, depending on how far the phone i
 
 After updating, test the prompt on a physical iPhone Duo: start a scan with the phone open, check the prompt appears, then close the phone and confirm the scan completes.
 
-#### Workaround for earlier SDK versions
+##### Workaround for earlier SDK versions
 
 Ask iPhone Duo users to close the phone before they start a scan. Users on older versions of your app will not see the SDK prompt, so we recommend showing this message before the scan until most iPhone Duo users have updated. For example: "Using a foldable phone? Close it before you start."
 
@@ -32,11 +32,11 @@ Ask iPhone Duo users to close the phone before they start a scan. Users on older
 
 **Affects:** all iProov iOS SDK versions in apps built with Xcode 27.0, on the iPhone Duo.
 
-#### Symptom
+##### Symptom
 
 If a scan is started with the phone open, the camera preview appears stretched once the phone is closed.
 
-#### Workaround
+##### Workaround
 Build your app with Xcode 27.1 or later.
 
 #### Note on data
